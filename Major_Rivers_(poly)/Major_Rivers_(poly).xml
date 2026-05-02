@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?><metadata>
+    <idinfo>
+        <citation>
+            <citeinfo>
+                <origin/>
+                <pubdate>19880101</pubdate>
+                <title>Major Rivers (poly)</title>
+                <geoform>vector digital data</geoform>
+            </citeinfo>
+        </citation>
+        <descript>
+            <abstract>Major rivers and water bodies derived from Metro's Riv_poly data layer. Includes: the Columbia, Willamette, Sandy, Clackamas and Lewis Rivers; Lake Oswego; Smith, Bybee, Vancouver and Sturgeon Lakes. Date of last data update: 2025-07-21 This is official RLIS data. Contact Person: Alicia Wood alicia.wood@oregonmetro.gov 503-813-7561 RLIS Metadata Viewer: https://gis.oregonmetro.gov/rlis-metadata/#/details/476 RLIS Terms of Use: https://rlisdiscovery.oregonmetro.gov/pages/terms-of-use</abstract>
+            <purpose>For general mapping purposes.</purpose>
+        </descript>
+        <timeperd>
+            <timeinfo>
+                <sngdate>
+                    <caldate>20250721</caldate>
+                </sngdate>
+            </timeinfo>
+            <current>Ground condition</current>
+        </timeperd>
+        <status>
+            <progress>Complete</progress>
+            <update>As needed</update>
+        </status>
+        <spdom>
+            <bounding>
+                <westbc>-123.486073179</westbc>
+                <eastbc>-121.65053671</eastbc>
+                <northbc>46.08065859</northbc>
+                <southbc>44.885714569</southbc>
+            </bounding>
+        </spdom>
+        <keywords>
+            <theme>
+                <themekt>None</themekt>
+                <themekey>River</themekey>
+                <themekey>stream</themekey>
+                <themekey>creek</themekey>
+                <themekey>lake</themekey>
+                <themekey>slough</themekey>
+                <themekey>drainage</themekey>
+                <themekey>hydrography</themekey>
+                <themekey>hydrology</themekey>
+            </theme>
+            <place>
+                <placekt>None</placekt>
+                <placekey>Portland</placekey>
+                <placekey>Multnomah County</placekey>
+                <placekey>Washington County</placekey>
+                <placekey>Clackamas County</placekey>
+                <placekey>Oregon</placekey>
+                <placekey>Clark County</placekey>
+                <placekey>Washington</placekey>
+            </place>
+        </keywords>
+        <accconst>None</accconst>
+        <useconst>This database and GIS data are made available under the RLIS Open Database End User License Agreement. See https://rlisdiscovery.oregonmetro.gov/pages/open-database-license.</useconst>
+        <browse>
+            <browsen>http://library.oregonmetro.gov/rlisdiscovery/browse_graphic/mjriv_fi.png</browsen>
+            <browsed>Rivers and streams in the Metro region shown with topography and the Metro boundary for orientation.</browsed>
+            <browset>PNG</browset>
+        </browse>
+    </idinfo>
+    <dataqual>
+        <posacc>
+            <horizpa>
+                <horizpar>Same as Metro's Riv_poly data layer. The Riv_poly layer was intially registered to the US Geological Survey (USGS) 7.5 minute quadrangles, and then adjusted visually at approximately 1:10000 using the 1998 Spencer Gross aerial photography.  Where photography was not available or banks and streambeds obscured, the USGS quad topography was used. Some of the major streams are registered to the tax lot map.</horizpar>
+            </horizpa>
+        </posacc>
+        <lineage>
+            <procstep>
+                <procdesc>Derived from Metros Riv_poly data layer which is an updated river and water body data layer of the Metro region created by using the previous Metro river and water body layer (an enhanced USGS hydrography layer which had been adjusted to taxlots). River and water body banks were adjusted or digitized at approximately 1:10000 using the 1998 Spencer Gross aerial photography. Where photography was not available or banks and riverbeds obscured, the USGS quad topography was used. The dataset has not been field checked.</procdesc>
+                <procdate>200102</procdate>
+            </procstep>
+            <procstep>
+                <procdesc>Projection information (.prj file), compatible with ArcGIS 8.1, was added to the layer.</procdesc>
+                <procdate>20010715</procdate>
+            </procstep>
+            <procstep>
+                <procdesc>Incorporated Clean Water Services line work in much of the Tualatin River subbasin.</procdesc>
+                <procdate>200607</procdate>
+            </procstep>
+            <procstep>
+                <procdesc>Changed native SDE storage precision from low to high</procdesc>
+                <procdate>20100122</procdate>
+            </procstep>
+            <procstep>
+                <procdesc>Cleaned up Sandy River geometry following a request from WCCCA</procdesc>
+                <procdate>20210416</procdate>
+            </procstep>
+        </lineage>
+    </dataqual>
+    <spdoinfo>
+        <direct>Vector</direct>
+        <ptvctinf>
+            <sdtsterm>
+                <sdtstype/>
+            </sdtsterm>
+        </ptvctinf>
+    </spdoinfo>
+    <eainfo>
+        <detailed>
+            <enttyp>
+                <enttypl>Mjriv_fi.dbf</enttypl>
+                <enttypd>Major river polygon attributes</enttypd>
+            </enttyp>
+            <attr>
+                <attrlabl>Class</attrlabl>
+                <attrdef>Class of water body</attrdef>
+                <attrdomv>
+                                        					
+                    
+                    <edom>
+                                                						
+                        
+                        <edomv>1</edomv>
+                                                						
+                        
+                        <edomvd>Major water body</edomvd>
+                                                					
+                    
+                    </edom>
+                                        					
+                    
+                    <edom>
+                                                						
+                        
+                        <edomv>2</edomv>
+                                                						
+                        
+                        <edomvd>Important water body</edomvd>
+                                                					
+                    
+                    </edom>
+                                        					
+                    
+                    <udom>NA</udom>
+                                        				
+                
+                </attrdomv>
+            </attr>
+            <attr>
+                <attrlabl>Area</attrlabl>
+                <attrdef>Area in square feet</attrdef>
+                <attrdomv>
+                                        					
+                    
+                    <udom>NA</udom>
+                                        				
+                
+                </attrdomv>
+            </attr>
+        </detailed>
+    </eainfo>
+    <distinfo>
+        <distrib>
+            <cntinfo>
+                <cntorgp>
+                    <cntorg>Metro Data Resource Center</cntorg>
+                </cntorgp>
+                <cntaddr>
+                    <addrtype>unknown</addrtype>
+                    <address>600 NE Grand Ave.</address>
+                    <city>Portland</city>
+                    <state>OR</state>
+                    <postal>97232</postal>
+                </cntaddr>
+                <cntvoice>503 797-1742</cntvoice>
+                <cntfax>503 797-1909</cntfax>
+                <cntemail>drc@oregonmetro.gov</cntemail>
+            </cntinfo>
+        </distrib>
+        <resdesc>Email drc@oregonmetro.gov or call 503-797-1742 for further instructions.</resdesc>
+        <distliab>The information in this file was derived from digital databases on Metro's GIS. Care was taken in the creation of this file. Metro cannot accept any responsibility for errors, omissions, or positional accuracy. There are no warranties, expressed or implied.</distliab>
+        <stdorder>
+            <digform>
+                <digtinfo>
+                    <formname>Shapefile</formname>
+                    <transize>1</transize>
+                </digtinfo>
+                <digtopt>
+                    <onlinopt>
+                        <computer>
+                            <networka>
+                                <networkr>http://www.oregonmetro.gov/rlisdiscovery</networkr>
+                            </networka>
+                        </computer>
+                        <accinstr>Email drc@oregonmetro.gov or call 503-797-1742 for further instructions.</accinstr>
+                    </onlinopt>
+                    <offoptn>
+                        <offmedia/>
+                        <recfmt>ISO 9660</recfmt>
+                    </offoptn>
+                </digtopt>
+            </digform>
+            <fees>No cost</fees>
+        </stdorder>
+    </distinfo>
+    <metainfo>
+        <metd>20250721</metd>
+        <metc>
+            <cntinfo>
+                <cntorgp>
+                    <cntorg>Metro Data Resource Center</cntorg>
+                    <cntper>Alicia Wood</cntper>
+                </cntorgp>
+                <cntaddr>
+                    <addrtype>mailing and physical</addrtype>
+                    <address>600 NE Grand Ave.</address>
+                    <city>Portland</city>
+                    <state>OR</state>
+                    <postal>97232</postal>
+                </cntaddr>
+                <cntvoice>503-813-7561</cntvoice>
+                <cntfax>503-797-1909</cntfax>
+                <cntemail>alicia.wood@oregonmetro.gov</cntemail>
+            </cntinfo>
+        </metc>
+        <metstdn>FGDC Content Standard for Digital Geospatial Metadata</metstdn>
+        <metstdv>FGDC-STD-001-1998</metstdv>
+        <mettc>local time</mettc>
+    </metainfo>
+</metadata>

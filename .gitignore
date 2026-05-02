@@ -1,0 +1,29 @@
+.DS_Store
+
+# Sensitive Info
+.env
+.env.local
+*.pem
+*.key
+*.bfg-report/
+
+# Common Folders
+node_modules/
+dist/
+build/
+__pycache__/
+
+# IDE Specific
+.vscode/
+.idea/
+
+# RStudio/Publishing files
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+rsconnect/
+
+# Generated Output
+*.html
+*.pdf

@@ -1,0 +1,947 @@
+
+# The Spatial Relationship Between Campsites, Homelessness Services, and Drug Offenses by Portland, OR Neighborhoods between 2025-2025
+Group 5 - Logan Rossell & Talia Walderman
+
+The number of homeless individuals in Portland, OR has increased over time from 11,430 at the start of 2024 to 18,260 individuals, according to the Homeless Services Department. We sought to explore the spatial relationship between homelessness in a neighborhood, available services, and documented crime in an effort to understand where areas of Portland, OR are underserving its unsheltered residents. 
+
+```{r include=FALSE}
+#data-wrangling
+library(tidyverse)
+library(xml2)
+library(skimr)
+library(readxl)
+
+#statistics
+library(car)
+library(gtsummary)
+library(gt)
+library(lawstat)
+library(lmtest)
+library(olsrr)
+
+#mapping and plots
+library(ggplot2)
+library(sf)
+library(sp)
+library(rnaturalearth)
+library(tidygeocoder)
+library(ggmap)
+library(GGally)
+library(plotly)
+library(ggnewscale)
+library(raster)
+
+#Text
+library(snakecase)
+library(extrafont)
+library(ggtext)
+library(stringr)
+```
+
+
+```{r, include=FALSE}
+# data importing and cleaning process
+
+# Load in Portland Neighborhood Map
+sf_pdx_nbrh <- st_read("Neighborhood_Boundaries.shp")
+sp_pdx_nbrh <- as(sf_pdx_nbrh, "Spatial")
+
+#Load Crime Data
+pdx_police_2024 <- read_csv("police/New_Offense_Data_2024.csv")
+pdx_police_combined <- pdx_police_2024
+
+pdx_crime <- pdx_police_combined %>%
+  filter(!is.na(OpenDataLat)) %>%
+  mutate(year = as.numeric(str_sub(ReportDate, start=-4))) %>%
+  mutate(occur_hour = OccurTime %/% 100)
+
+#standardizing column names
+old_col_names <- names(pdx_crime)
+new_col_names <- lapply(old_col_names, to_snake_case)
+names(pdx_crime) <- new_col_names
+colnames(pdx_crime)[colnames(pdx_crime) == 'open_data_lon'] <- 'lon'
+colnames(pdx_crime)[colnames(pdx_crime) == 'open_data_lat'] <- 'lat'
+
+# The crime data came with neighborhoods already labled, but we are replacing them with
+# our computed lables to make them consistent with other datasets. 
+# When comparing the original lables to our computed lables most every pair match
+# and when they didn't match it was either because our computed lables had identified
+# the neighborhood where the orignal data had 'other' or it was a neighborhood which
+# does not appear in our neighborhood boundary shape file.
+
+#drop row without lon, lat otherwise the following steps will fail
+pdx_crime <- pdx_crime[!is.na(pdx_crime$lon) & !is.na(pdx_crime$lat), ]
+
+#drop existing neighborhood data
+pdx_crime <- subset(pdx_crime, select = -c(neighborhood))
+
+# convert crime coordinates into a spacial object then transform them into web mercador format to match sp_pdx_nbrh
+coords <- cbind(pdx_crime$lon, pdx_crime$lat)
+pdx_crime_coords_lon_lat <- SpatialPoints(coords, proj4string = CRS("+init=epsg:4326"))
+pdx_crime_coords_sp <- spTransform(pdx_crime_coords_lon_lat, CRS(proj4string(sp_pdx_nbrh)))
+
+labels <- over(pdx_crime_coords_sp, sp_pdx_nbrh)
+pdx_crime$neighborhood <- labels$NAME
+
+write.csv(pdx_crime, "pdx_crime.csv", row.names=FALSE)
+
+# Delete all the temp tables 
+rm(list = ls(pattern = "^pdx_police_"))
+rm(new_col_names)
+rm(old_col_names)
+rm(coords)
+rm(pdx_crime_coords_lon_lat)
+rm(pdx_crime_coords_sp)
+rm(labels)
+
+#Load IRP Clean Sites
+clean_sites <- read.csv("IRP_Clean_Sites.csv")
+#standardizing column names
+old_col_names <- names(clean_sites)
+new_col_names <- lapply(old_col_names, to_snake_case)
+names(clean_sites) <- new_col_names
+# standardize property_details and null values
+clean_sites <- clean_sites %>%
+  mutate(property_details = str_squish(property_details)) %>%
+  mutate(across(where(is.character), ~na_if(.x, ""))) %>%
+  mutate(across(where(is.character), ~na_if(.x, "-"))) %>%
+  mutate(across(where(is.character), ~na_if(.x, "N/A")))
+
+# converting x and y coordinates from web mercator to longitude and latitude
+# to convert we will need to use the sf package to translate the web mercator
+# points into a spacial object, switch to lat and on within that object,
+# then turn our spacial object back into a normal dataframe
+clean_sites_spacial <- st_as_sf(clean_sites, coords = c("x", "y"), crs = 3857)
+# crs = 4326 will convert to lon and lat
+clean_sites_coords <- st_transform(clean_sites_spacial, crs = 4326)
+clean_sites <- clean_sites_coords %>%
+  mutate(lon = st_coordinates(.)[,1],
+         lat = st_coordinates(.)[,2]) %>%
+  st_drop_geometry()
+
+# drop rows with negative needle counts (this deletes 6 observations)
+# drop rows with negative bio material counts (this deletes 4 observations)
+# drop rows with negative people counts (this deletes 1 observation)
+dim(clean_sites %>% filter(needle_qty >= 0 | bio_material_qty >= 0 | people_cnt >= 0))
+
+#drop row without lon, lat otherwise the following steps will fail
+clean_sites <- clean_sites[!is.na(clean_sites$lon) & !is.na(clean_sites$lat), ]
+
+# convert clean site coordinates into a spacial object then transform them into web mercador format to match sp_pdx_nbrh
+coords <- cbind(clean_sites$lon, clean_sites$lat)
+clean_sites_coords_lon_lat <- SpatialPoints(coords, proj4string = CRS("+init=epsg:4326"))
+clean_sites_coords_sp <- spTransform(clean_sites_coords_lon_lat, CRS(proj4string(sp_pdx_nbrh)))
+
+labels <- over(clean_sites_coords_sp, sp_pdx_nbrh)
+clean_sites$neighborhood <- labels$NAME
+
+write.csv(clean_sites, "pdx_clean_sites.csv", row.names=FALSE)
+
+rm(clean_sites_coords)
+rm(clean_sites_spacial)
+rm(new_col_names)
+rm(coords)
+rm(clean_sites_coords_lon_lat)
+rm(clean_sites_coords_sp)
+rm(labels)
+```
+
+```{r include=FALSE}
+#commented out to make loading faster
+# #Load and Clean Portland Services Data
+# # Read the KML file
+# kml_raw <- read_xml("PortlandServices.kml")
+# ns <- xml_ns(kml_raw)
+# 
+# # Find all Placemark entries
+# placemarks <- xml_find_all(kml_raw, ".//d1:Placemark", ns)
+# 
+# # Extraction Loop
+# pdx_services <- map_df(placemarks, function(p) {
+#   get_extended_data <- function(xml_node, field_name) {
+#     xpath <- paste0(".//d1:Data[@name='", field_name, "']/d1:value")
+#     val <- xml_text(xml_find_first(xml_node, xpath, ns))
+#     return(val)
+#   }
+#   data.frame(
+#     name               = xml_text(xml_find_first(p, "./d1:name", ns)),
+#     address            = xml_text(xml_find_first(p, "./d1:address", ns)),
+#     max_people         = get_extended_data(p, "Max People"),
+#     service_provider   = get_extended_data(p, "Service Provider"),
+#     pods_spots         = get_extended_data(p, "Pods/Spots"),
+#     notes              = get_extended_data(p, "Notes"),
+#     referral           = get_extended_data(p, "Referral"),
+#     shelter_organizers = get_extended_data(p, "Shelter Organizers"),
+#     type_of_units      = get_extended_data(p, "Type of Units"),
+#     stringsAsFactors   = FALSE
+#   )
+# })
+# 
+# # standardize name and null values
+# pdx_services <- pdx_services %>%
+#   mutate(name = str_squish(name)) %>%
+#   mutate_all(na_if,"") %>%
+#   mutate_all(na_if, "-")
+# 
+# clean_addresses <- function(addr_vec) {
+#   addr_vec %>%
+#     str_replace_all("\n", " ") %>%
+#     str_replace_all("Or ", "OR ") %>%
+#     str_replace_all(" ,", ",") %>%
+#     str_remove("#.*") %>%
+#     str_remove_all("(?i)Suite [0-9A-Z]+") %>%
+#     str_remove_all("(?i)bldg [A-Z]+") %>%
+#     str_remove_all("(?i)Second Floor") %>%
+#     str_remove_all("(?i)Aquatic Center") %>%
+#     str_remove_all("(?i)Distribution only") %>%
+#     str_remove_all("(?i)\\(.*\\)") %>% 
+#     str_remove("-[0-9]{4}") %>%
+#     str_replace_all("(?i)Porltand", "Portland") %>%
+#     str_replace_all("(?i)Portlnand", "Portland") %>%
+#     str_squish() %>%
+#     str_remove_all("[.,]")
+# }
+# 
+# pdx_services <- pdx_services %>%
+#   mutate(address_clean = clean_addresses(address))
+# 
+# pdx_services <- pdx_services %>%
+#   mutate(completeness_score = rowSums(!is.na(.))) %>%
+#   group_by(name) %>%
+#   arrange(desc(completeness_score)) %>%
+#   slice(1) %>%
+#   ungroup() %>%
+#   dplyr::select(-completeness_score)
+# 
+# pdx_services <- pdx_services %>%
+#   mutate(completeness_score = rowSums(!is.na(.))) %>%
+#   group_by(address_clean) %>%
+#   arrange(desc(completeness_score)) %>%
+#   slice(1) %>%
+#   ungroup() %>%
+#   dplyr::select(-completeness_score)
+# 
+# pdx_services <- pdx_services %>%
+#   tidygeocoder::geocode(address = address_clean, method = 'arcgis')
+# 
+# failed_addresses <- pdx_services %>%
+#   filter(is.na(lat))
+# failed_addresses$address_clean
+# 
+# #dealing with duplicated entries by lat, long, and service provider
+# pdx_services <- pdx_services %>%
+#   mutate(completeness_score = rowSums(!is.na(.))) %>%
+#   group_by(lat, long, service_provider) %>%
+#   arrange(desc(completeness_score)) %>%
+#   slice(1) %>%
+#   ungroup() %>%
+#   dplyr::select(-completeness_score)
+# 
+# # Labeling likely location attributes based on name
+# pdx_services <- pdx_services %>%
+#   mutate(likely_food_source = ifelse(grepl('Food|Pantry|Feed|Hungry|Meals|Groceries|SVDP|Francis Center|Lift Urban|Beacon|William Temple|Mainspring|Sharon Community Services|One HOPE Fellowship', name, ignore.case = TRUE), 1, 0)) %>%
+#   mutate(likely_religious = ifelse(grepl('Church|Catholic|Christian|Gospel|Ministries|Holy|Lutheran|Christ|Ministry|Bethlehem|Baptist|Faith|God|SVDP', name, ignore.case = TRUE), 1, 0)) %>%
+#   mutate(library_location = ifelse(grepl('Library', name, ignore.case = TRUE), 1, 0)) %>%
+#   mutate(school_affiliated_location = ifelse(grepl('School | Elementary', name, ignore.case = TRUE), 1, 0)) %>%
+#   mutate(salvation_army_location = ifelse(grepl('Salvation Army', name, ignore.case = TRUE), 1, 0)) %>%
+#   mutate(vetran_affiliated_location = ifelse(grepl("Veteran|Veteran's|VA", name, ignore.case = TRUE), 1, 0)) %>%
+#   mutate(women_affiliated_location = ifelse(grepl("Women|Woman|Women's|Woman's", name, ignore.case = TRUE), 1, 0)) %>%
+#   mutate(community_center = ifelse(grepl("Community Center|Day Center|Arts Center|Music Center|Action Center|Resource Center|Day Storage|Hawthorne Holds|New Avenues|Hygiene Hub|(recycling)|Shower Project", name, ignore.case =TRUE),1, 0)) %>%
+#   mutate(addiction_services = ifelse(grepl("Detox|Sobering|Rahab|Recovery Center|Pathway Center", name, ignore.case =TRUE),1, 0)) %>%
+#   mutate(healthcare_services = ifelse(grepl("clinic|health|healthcare|Marie Equi|Central City Concern", name, ignore.case =TRUE),1, 0)) %>%
+#   mutate(shelter_services = case_when(grepl("Shelter|Motel|Hospitality|Marie Equi|Ground Score|Day Storage|WeShine|St Johns Drop-In|Ground Score|PHC|HomePlate", name, ignore.case =TRUE) ~ 1, !is.na(type_of_units) ~1, TRUE ~ 0)) %>%
+#   mutate(apartment_services = case_when(is.na(type_of_units) & !is.na(max_people) & max_people > 0 ~ 1, TRUE ~0))
+# 
+# #standardizing column names
+# old_col_names <- names(pdx_services)
+# new_col_names <- lapply(old_col_names, to_snake_case)
+# names(pdx_services) <- new_col_names
+# colnames(pdx_services)[colnames(pdx_services) == 'long'] <- 'lon'
+# 
+# #drop row without lon, lat otherwise the following steps will fail
+# pdx_services <- pdx_services[!is.na(pdx_services$lon) & !is.na(pdx_services$lat), ]
+# 
+# # convert services coordinates into a spacial object then transform them into web mercador format to match sp_pdx_nbrh
+# coords <- cbind(pdx_services$lon, pdx_services$lat)
+# pdx_services_coords_lon_lat <- SpatialPoints(coords, proj4string = CRS("+init=epsg:4326"))
+# pdx_services_coords_sp <- spTransform(pdx_services_coords_lon_lat, CRS(proj4string(sp_pdx_nbrh)))
+# 
+# labels <- over(pdx_services_coords_sp, sp_pdx_nbrh)
+# pdx_services$neighborhood <- labels$NAME
+# 
+# # Fix inaccurate services lat and lon
+# pdx_services$lat[pdx_services$address_clean == "3340 NE Martin Luther King Jr Blvd"] <- 45.547379
+# pdx_services$lon[pdx_services$address_clean == "3340 NE Martin Luther King Jr Blvd"] <- -122.661469
+# pdx_services$neighborhood[pdx_services$address_clean == "3340 NE Martin Luther King Jr Blvd"] <- "ELIOT"
+# pdx_services$lat[pdx_services$address_clean == "NW 6th Ave & NW Glisan"] <- 45.526626
+# pdx_services$lon[pdx_services$address_clean == "NW 6th Ave & NW Glisan"] <- -122.676566
+# pdx_services$neighborhood[pdx_services$address_clean == "NW 6th Ave & NW Glisan"] <- "OLD TOWN"
+# 
+# write.csv(pdx_services, "pdx_services.csv", row.names=FALSE)
+# 
+# rm(coords)
+# rm(pdx_services_coords_lon_lat)
+# rm(pdx_services_coords_sp)
+# rm(labels)
+# rm(kml_raw)
+# rm(new_col_names)
+# rm(placemarks)
+
+
+```
+
+```{r include=FALSE}
+# subsitutes for commented code block above
+pdx_services <- read_csv("pdx_services.csv")
+```
+
+
+```{r, include=FALSE}
+#Load Neighborhood Demographic Data
+population <- read_excel("portland_neighborhood_demographic_data_2010_and_2020_census.xlsx")
+
+#delete unnecessary columns
+population <- population[, -c(1,3,5:45,47,49,51:71,73:146,148:157,159:163,165:283)]
+#rename columns
+names(population) <- stringr::str_extract(names(population), "(?<=_)[^_]+(?=_)")
+population <- population |> rename(neighborhood = 1)
+population$neighborhood <- toupper(population$neighborhood)
+#Correct inconsistent neighborhood naming
+population <- population %>%
+  mutate(neighborhood = str_replace(neighborhood, "-", "/"))
+population[15,1] <- "ARDENWALD-JOHNSON CREEK"
+population[22,1] <- "BRENTWOOD-DARLINGTON"
+population[31,1] <- "CRESTON-KENILWORTH"
+population[39,1] <-	"FOSTER-POWELL"
+population[51,1] <-	"HOSFORD-ABERNETHY"
+population[60,1] <-	"LLOYD"
+population[67,1] <-	"MT. SCOTT-ARLETA"
+population[82,1] <-	"POWELLHURST-GILBERT"
+population[89,1] <- "SELLWOOD-MORELAND"
+population[99,1] <-	"SYLVAN-HIGHLANDS"  
+
+#delete non-neighborhood rows
+population <- population[-(1:12), ]
+
+write.csv(population, "population.csv", row.names=FALSE)
+
+#Generating Combined Summary Table
+clean_sites_count <- clean_sites %>%
+  filter(!is.na(neighborhood)) %>%
+  group_by(neighborhood) %>%
+  summarise(clean_site_count = n())
+
+pdx_crime_2024_count <- pdx_crime %>%
+  filter(!is.na(neighborhood)) %>%
+  filter(year == 2024 | year == 2025) %>%
+  group_by(neighborhood, offense_category) %>%
+  summarise(crime_count = n(), .groups = "drop")
+pdx_crime_2024_count <- pdx_crime_2024_count %>%
+  pivot_wider(
+    names_from = offense_category,
+    values_from = crime_count,
+    values_fill = 0
+  )
+
+pdx_services_count <- pdx_services %>%
+  filter(!is.na(neighborhood)) %>%
+  group_by(neighborhood) %>%
+  summarise(service_count = n(),
+            across(
+  .cols = c(food_count =likely_food_source, 
+    religious_count = likely_religious,
+    library_count = library_location,
+    school_count = school_affiliated_location,
+    salvation_army_count = salvation_army_location,
+    veteran_affiliated_count = vetran_affiliated_location,
+    women_affiliated_count= women_affiliated_location,
+    community_center_count = community_center,
+    addiction_service_count = addiction_services,
+    healthcare_count = healthcare_services,
+    shelter_count = shelter_services,
+    apartment_count = apartment_services),
+  .fns = ~ sum(.x, na.rm = TRUE)
+  ))
+  
+combined_counts <- clean_sites_count
+combined_counts <- full_join(combined_counts, pdx_crime_2024_count, by = "neighborhood")
+combined_counts <- full_join(combined_counts, pdx_services_count, by = "neighborhood")
+combined_counts <- full_join(combined_counts, population, by = "neighborhood")
+
+#replace all NA values with zeros
+#combined_counts <- combined_counts %>% replace(is.na(.), 0)
+
+#create an aggregated crime count
+combined_counts <- combined_counts %>%
+  mutate(crime_count = rowSums(across(4:25), na.rm = TRUE))
+#create an "other" category for services for non-significant categories
+combined_counts <- combined_counts %>%
+  mutate(other_services = rowSums(across(29:37), na.rm = TRUE))
+
+#keep only rows with population data
+pdx_combined_counts <- combined_counts[combined_counts$total != 0, ]
+
+write.csv(combined_counts, "pdx_combined_counts.csv", row.names=FALSE)
+```
+
+
+
+## Regression
+```{r include=FALSE}
+# Data Prep For Regression 
+
+# creating per-capita versions of all non-percentage variables
+target_cols <- c(seq(2,35),44,45)
+combined_counts_per_capita <- pdx_combined_counts %>%
+  mutate(across(all_of(target_cols), ~ .x / total, .names = "{.col}_per_capita"))
+combined_counts_per_capita <- combined_counts_per_capita[ ,c(-seq(2,35),-44,-45)]
+
+#remove unhelpful columns
+model_data <- combined_counts_per_capita %>% dplyr::select(-c(neighborhood,
+                                       Embezzlement_per_capita,
+                                       `Homicide Offenses_per_capita`,
+                                       `Pornography/Obscene Material_per_capita`,
+                                       `Stolen Property Offenses_per_capita`,
+                                       `Human Trafficking Offenses_per_capita`,
+                                       `Kidnapping/Abduction_per_capita`,
+                                       `Animal Cruelty Offenses_per_capita`,
+                                       `Stolen Property Offenses_per_capita`,
+                                       food,
+                                       total,
+                                       `Fraud Offenses_per_capita`,
+                                       hhinc,
+                                       `Motor Vehicle Theft_per_capita`,
+                                       medage,
+                                       `Counterfeiting/Forgery_per_capita`))
+
+# create logged version of dependent variable
+model_data$log_clean_sites_per_capita <- log(model_data$clean_site_count_per_capita + 0.001)
+```
+
+### Overly Simplistic Regression
+Throwing all our variables into a linear regression produced a model with a high R-squared value, but it does not satisfy the assumptions of linear regression, thus making this a misleading model.
+```{r include=FALSE}
+full_model_naive <- lm(clean_site_count ~ . - neighborhood, data = combined_counts)
+
+# 4. Run the stepwise selection
+stepwise_results_naive <- ols_step_both_p(full_model_naive, pent = 0.05, prem = 0.4)
+
+# 5. View and Plot
+print(stepwise_results_naive)
+plot(stepwise_results_naive)
+```
+
+```{r echo=FALSE}
+linear_model_naive <- lm(clean_site_count ~ 
+    `Assault Offenses` +
+      Burglary +
+      `Extortion/Blackmail` +
+      shelter_count +
+      crime_count +
+      Embezzlement +
+      `Counterfeiting/Forgery` +
+      `Homicide Offenses` +
+      `Drug/Narcotic Offenses` +
+      `Human Trafficking Offenses` +
+      `Stolen Property Offenses`,
+   data = combined_counts)
+
+summary(linear_model_naive)
+```
+
+
+### Nuanced Regression
+Accounting for population variation between neighborhoods and for the non-linearity of the data produces a more accurate but less intuitive model, which serves as a reminder to question the preconceived notions we all hold about homelessness.
+
+```{r echo=FALSE}
+# creating regression equation
+
+linear_model <- lm(log_clean_sites_per_capita ~ 
+     Vandalism_per_capita +
+     Burglary_per_capita +
+     `Weapon Law Violations_per_capita` +
+     library_count_per_capita +
+       pov,
+   data = model_data)
+
+summary(linear_model)
+```
+
+
+```{r include=FALSE}
+# combined_counts <- pdx_combined_counts %>%
+#   mutate(
+#     sites = clean_site_count/total,
+#     crime = crime_count/total,
+#     services = service_count/total,
+#     drug_crimes = `Drug/Narcotic Offenses`/total
+#   )
+```
+
+```{r include=FALSE}
+par(mfrow = c(2, 2))
+plot(linear_model)
+```
+
+
+
+```{r include=FALSE}
+# plotting histogram of residuals to check for normality
+hist(residuals(linear_model))
+
+# Run the Shapiro-Wilk test
+res1 <- residuals(linear_model)
+shapiro.test(res1)
+
+```
+
+```{r include=FALSE}
+#check for heteroskedasticity
+plot(fitted(linear_model), residuals(linear_model))
+
+bptest(linear_model)
+```
+
+```{r include=FALSE}
+#checking for multicolinearity
+print("Model 1")
+vif(linear_model)
+```
+
+## Visualizations
+
+```{r include=FALSE}
+# Setting up Data for maps
+sf_pdx_nbrh <- st_read("Neighborhood_Boundaries.shp", quiet = TRUE)
+
+map_combined <- sf_pdx_nbrh %>%
+  left_join(combined_counts, by = c("NAME" = "neighborhood"))
+
+map_combined <- map_combined %>%
+  mutate(clean_sites_per_thousand_residents = round(clean_site_count/total*1000, digits=2))
+
+# load river data
+pdx_water <- st_read("./Major_Rivers_(poly)/Major_Rivers_(poly).shp")
+pdx_water <- st_transform(pdx_water, st_crs(map_combined))
+
+
+#load major roadway data
+pxd_major_roads <- st_read("./Major_Arterials/Major_Arterials.shp")
+pxd_major_roads <- st_transform(pxd_major_roads, st_crs(map_combined))
+
+pdx_highways <- pxd_major_roads %>% 
+  filter(FTYPE %in% c("HWY", "FWY", NA)) %>%
+  filter(STREETNAME %in% c("I5", "I205", "I84"))
+```
+
+
+### Choropleth Map - Homeless Campsites Cleaned by the IRP
+
+#### What is the IRP?
+
+"The Impact Reduction Program is designed to be a stopgap measure that addresses the issues of hygiene, waste management, and public access that arise as a result of unsheltered homelessness. The program treats the symptoms of the problem of homelessness, but is not designed to be a root cause solution to homelessness."
+Source: https://www.portland.gov/homelessness-impact-reduction/overview
+
+```{r include=FALSE}
+# Exclude rows with missing neighborhoods
+pdx_services_map <- pdx_services[!is.na(pdx_services$neighborhood), ]
+clean_sites_map <- clean_sites[!is.na(clean_sites$neighborhood), ]
+pdx_crime_map <- pdx_crime[!is.na(pdx_crime$neighborhood), ]
+
+# Convert non-aggregated variables to sf
+services_sf <- st_as_sf(pdx_services_map,coords = c("lon", "lat"), crs = 4326)
+sites_sf <- st_as_sf(clean_sites_map, coords = c("lon", "lat"), crs = 4326)
+crime_sf <- st_as_sf(pdx_crime_map, coords = c("lon", "lat"), crs = 4326)
+
+services_sf <- st_transform(services_sf, st_crs(map_combined))
+sites_sf <- st_transform(sites_sf, st_crs(map_combined))
+crime_sf <- st_transform(crime_sf, st_crs(map_combined))
+```
+
+
+
+```{r include=FALSE}
+
+#set up colors to be used in map
+custom_blues = c("#005499", "#0071A4", "#5E8FB5", "#90ABC4", "#B6C4D2", "white")
+neighbhorhood_border_color = "#F2ECE6"
+na_color = "#F2ECE6"
+river_color = "#B3ADA4"
+road_color = "#908B84" 
+
+#define color bins
+start_value = 0
+stop_value = 100
+num_cuts = 5
+
+bins = seq(start_value, stop_value, length.out=num_cuts)
+bin_lables = c()
+for( i in seq(start_value+1, length(bins))) {
+  left_edge = bins[i]
+  right_edge = bins[i+1]-1
+  if(i == length(bins)){
+    bin_lables = append(bin_lables, paste0(bins[i],"+"))
+    break
+  }
+  bin_lables = append(bin_lables, paste0(left_edge,"-",right_edge))
+}
+rev_bin_lables = rev(bin_lables)
+
+map_combined$clean_sites_per_thousand_bin <- cut(
+  map_combined$clean_sites_per_thousand_residents,
+  breaks = c(-Inf, bins, Inf),
+  labels = c(0,bin_lables),
+  right = TRUE,
+  include.lowest = TRUE
+)
+map_combined$clean_sites_per_thousand_bin <- factor(
+  map_combined$clean_sites_per_thousand_bin,
+  levels = c(rev_bin_lables, 0)
+)
+
+# Clip and force the correct geometry type
+neighborhood_mask <- st_union(map_combined)
+pdx_water_clipped <- st_intersection(pdx_water, neighborhood_mask) %>%
+  st_collection_extract("POLYGON")
+pdx_highways_clipped <- st_intersection(pdx_highways, neighborhood_mask) %>%
+  st_collection_extract("LINESTRING")
+
+```
+
+```{r warning=FALSE,echo=FALSE}
+# Build the map
+
+
+map_sites_only <- ggplot() +
+  geom_sf(data = map_combined,
+          alpha = 0.99,
+          color = neighbhorhood_border_color,
+          linewidth = 0.4,
+          aes(fill = clean_sites_per_thousand_bin,
+              ids = NAME,
+              text = paste0("Neighborhood: ", NAME, "<br>",
+                            "Sites/1k residents: ", clean_sites_per_thousand_residents,"<br>",
+                            "Total Sites: ", clean_site_count))) +
+  geom_sf(data = pdx_water_clipped, fill = river_color, color = NA, linewidth = 0.1) +
+  geom_sf(data = pdx_highways_clipped, color = road_color, linewidth = 0.4) + 
+  scale_fill_manual(values = custom_blues, na.value = na_color) +
+  theme_minimal() +
+  theme(
+    panel.grid.major = element_blank(),
+    axis.text = element_blank(),
+    axis.title = element_blank(),
+    panel.background = element_rect(fill=na_color)
+  ) +
+  labs(fill = "Clean Sites\nPer Thousand Residents",
+       title = "Portland Neighborhoods") +
+  annotate("text", x = -13675000, y = 5723000, label = "Willamette River", size = 3, color = river_color, vjust = 0, hjust = 1) +
+  geom_segment(aes(x = -13670500, xend= -13669500, y = 5723000, yend = 5720000), color = river_color) +
+  annotate("text", x = -13656000, y = 5719200, label = "I5", size = 3, color = road_color, vjust = 0, hjust = 1) +
+  annotate("text", x = -13641000, y = 5712800, label = "I205", size = 3, color = road_color, vjust = 0, hjust = 1) +
+  annotate("text", x = -13635000, y = 5707000, label = "I84", size = 3, color = road_color, vjust = 0, hjust = 1) +
+  annotate("text", x = -13635000, y = 5723000, label = "^\nN", size = 4, color = road_color, vjust = 0, hjust = 1, fontface = "bold")
+
+p <- ggplotly(map_sites_only, tooltip = "text")
+
+
+# Add caption for extra context
+p <- p %>% layout(
+    title = list(
+        text = "Portland Neighborhoods",
+        x = 0,
+        xanchor = 'left',
+        xref = 'paper',
+        pad = list(l=0),
+        font = list(size = 18)
+    ),
+    annotations = list(
+        x = 0,    
+        y = -0.01,
+        text = "Clean Sites are homeless encampments reported to and removed by Portland’s Impact Reduction Program<br>Data shows all clean sites from 2024 & 2025", 
+        showarrow = F, 
+        xref = 'paper', 
+        yref = 'paper', 
+        xanchor = 'left',
+        yanchor = 'top', 
+        align = 'left',
+        font = list(size = 10)
+    ),
+    margin = list(t = 60, b = 40)
+)
+
+
+p
+```
+
+
+
+
+
+
+```{r message=FALSE, warning=FALSE, echo=FALSE}
+drug_crime <- crime_sf %>%
+  mutate(occur_date = mdy(occur_date)) %>%
+  filter(offense_category == "Drug/Narcotic Offenses",
+         year(occur_date) %in% c(2024,2025))
+
+map_all_variables <- map_sites_only <- ggplot() +
+  geom_sf(data = map_combined, 
+          color = neighbhorhood_border_color,
+          linewidth = 0.4,
+          aes(fill = clean_sites_per_thousand_bin,
+              text = paste0("Neighborhood: ", NAME, "<br>",
+                            "Sites/1k residents: ", clean_sites_per_thousand_residents,"\n",
+                            "Services: ", service_count,"\n",
+                            "Drug/Narcotic Offenses: ",`Drug/Narcotic Offenses`))) +
+  geom_sf(data = pdx_water_clipped, fill = river_color, color = NA, linewidth = 0.1) +
+  geom_sf(data = pdx_highways_clipped, color = road_color, linewidth = 0.4) + 
+  scale_fill_manual(values = custom_blues, na.value = na_color) +
+  geom_sf(data = drug_crime, color = "#1b5e20", fill="#81c784", size = 1, shape=21, stroke=0.3) +
+  geom_sf(data = services_sf, color = "#7b1fa2", fill="#ce93d8", size = 1, shape=21, stroke=0.3) +
+  labs(fill = "Clean Sites\nPer Thousand Residents") +
+  theme_minimal() +
+  theme(
+    panel.grid.major = element_blank(),
+    axis.text = element_blank(),
+    axis.title = element_blank(),
+    panel.background = element_rect(fill=na_color),
+    #plot.title = ggtext::element_markdown(size = 12, face = "bold"),
+    plot.margin = margin(t = 20, r = 10, b = 10, l = 10)
+  ) +
+  annotate("text", x = -13675000, y = 5723000, label = "Willamette River", size = 3, color = river_color, vjust = 0, hjust = 1) +
+  geom_segment(aes(x = -13670500, xend= -13669500, y = 5723000, yend = 5720000), color = river_color) +
+  annotate("text", x = -13656000, y = 5719200, label = "I5", size = 3, color = road_color, vjust = 0, hjust = 1) +
+  annotate("text", x = -13641000, y = 5712800, label = "I205", size = 3, color = road_color, vjust = 0, hjust = 1) +
+  annotate("text", x = -13635000, y = 5707000, label = "I84", size = 3, color = road_color, vjust = 0, hjust = 1) +
+  annotate("text", x = -13635000, y = 5723000, label = "^\nN", size = 4, color = road_color, vjust = 0, hjust = 1, fontface = "bold")
+
+p <- ggplotly(map_all_variables, tooltip = "text")
+p <- p %>% layout(
+  title = list(
+        text = "Portland Neighborhoods showing <span style='color:#7b1fa2;'><b>Homelessness Services</b></span><br>and <span style='color:#1b5e20;'><b>Drug/Narcotic Offenses</b></span>",
+        x = 0,
+        xanchor = 'left',
+        xref = 'paper',
+        pad = list(l=0),
+        font = list(size = 18)
+    ),
+    # Add caption for extra context
+    annotations = list(
+        x = 0,    
+        y = -0.01,
+        text = "Clean Sites are homeless encampments reported to and removed by Portland’s Impact Reduction Program<br>Data shows all clean sites from 2024 & 2025", 
+        showarrow = F, 
+        xref = 'paper', 
+        yref = 'paper', 
+        xanchor = 'left',
+        yanchor = 'top', 
+        align = 'left',
+        font = list(size = 10)
+    ),
+    margin = list(t = 60, b = 40)
+)
+
+p
+```
+
+### Homelessness Services Offered in Portland, OR
+
+```{r include=FALSE}
+#Pivot the graph
+services_bar <- pdx_services %>%
+  pivot_longer(
+    cols = c(likely_food_source,likely_religious,library_location,school_affiliated_location,salvation_army_location,women_affiliated_location,community_center,addiction_services,healthcare_services,shelter_services,apartment_services),
+    names_to = "Category",
+    values_to = "Count"
+  )
+#Include only rows with a service
+services_bar <- services_bar %>%
+  filter(Count == 1)
+
+#Brute force the order of the bars by number of services
+services_bar <- services_bar %>%
+  mutate(Category = factor(Category, levels = rev(c("apartment_services","shelter_services","likely_food_source","likely_religious","community_center","school_affiliated_location","healthcare_services","library_location","addiction_services","salvation_army_location","women_affiliated_location"))))
+
+#Create three separate the data labels so they can be spaced appropriately
+services_bar_labels <- services_bar %>%
+  group_by(Category) %>%
+  filter(Category %in% c("community_center","healthcare_services","library_location","likely_food_source","likely_religious","school_affiliated_location","shelter_services")) %>%
+  summarize(
+    total = n()
+  )
+
+services_bar_labels_high <- services_bar %>%
+  group_by(Category) %>%
+  filter(Category == "apartment_services") %>%
+  summarize(
+    total = n()
+  )
+
+services_bar_labels_low <- services_bar %>%
+  group_by(Category) %>%
+  filter(Category %in% c("addiction_services","salvation_army_location")) %>%
+  summarize(
+    total = n()
+  )
+
+services_bar_labels_lowest <- services_bar %>%
+    group_by(Category) %>%
+  filter(Category == "women_affiliated_location") %>%
+  summarize(
+    total = n()
+  )
+
+#Rename the axis labels for easier interpretation
+service_y_labels <- rev(c("High Service Apartment","Temporary Shelter","Food Pantry","Religious Institution","Community Center","School","Medical & Behavioral Health Facility","Library","Addiction Service","Salvation Army","Women Affiliated Service"))
+service_y_labels <- str_wrap(service_y_labels, width = 20)
+
+#Color palette
+service_colors_bar <- c("grey","grey","#a7db6b","grey","#337537","grey","grey","grey","grey", "#dfb9eb","#742883")
+```
+
+
+```{r message=FALSE, warning=FALSE, echo=FALSE}
+ggplot(data=services_bar, aes(x=fct_reorder(Category,Count),y=Count,fill=Category)) +
+  geom_bar(stat="identity") +
+  geom_label(data = services_bar_labels, 
+             aes(x= Category, y = total, label = total), color = "black", label.size = NA, nudge_y = 5, fill = NA) +
+  geom_label(data = services_bar_labels_high, 
+             aes(x= Category, y = total, label = total), color = "black", label.size = NA, nudge_y = 5, fill = NA) +
+  geom_label(data = services_bar_labels_low, 
+             aes(x= Category, y = total, label = total), color = "black", label.size = NA, nudge_y = 5, fill = NA) +
+  geom_label(data = services_bar_labels_lowest, 
+             aes(x= Category, y = total, label = total), color = "black", label.size = NA, fill=NA,  nudge_y = 5) +
+  scale_x_discrete(labels=stringr::str_wrap(service_y_labels, width = 20)) +
+  scale_y_continuous(expand = expansion(mult = c(0, 0.1))) +
+  scale_fill_manual(values = service_colors_bar) +
+  labs(x= NULL,
+       y= NULL,
+       title = "Total Number of Homeless Services and Shelters",
+       caption = "Source: https://www.portland.gov/homeless/homeless-data") +
+  theme_minimal() +
+  theme(panel.grid.major = element_blank(),
+        panel.grid.minor = element_blank(),
+        legend.position = "none",
+        axis.text.x = element_blank(),
+        axis.text.y = element_text(color="black", margin = margin(r = 0)),
+        plot.title.position = "plot",
+        plot.caption.position = "plot",
+        plot.title = element_text(hjust = 0, size = 15, margin = margin(b = 20)),
+        plot.caption = element_text(hjust = 0, margin = margin(t = 10)),
+        plot.margin = margin(t = 20, r = 5, b = 20, l = 20)) +
+  coord_flip()
+
+```
+
+### Where Shelters and Health Care Services are Located
+
+```{r include=FALSE}
+
+#pivot the graph
+services_map_df <- services_sf %>%
+  pivot_longer(
+    cols = c(likely_food_source,likely_religious,library_location,school_affiliated_location,salvation_army_location,women_affiliated_location,community_center,addiction_services,healthcare_services,shelter_services,apartment_services),
+    names_to = "Category",
+    values_to = "Count"
+  ) %>%
+  filter(Count == 1)
+
+#Change the labels
+service_type_cols <- c("apartment_services","shelter_services","likely_food_source","likely_religious","community_center","school_affiliated_location","healthcare_services","library_location","addiction_services","salvation_army_location","women_affiliated_location")
+
+service_y_labels <- c("High Service Apartment","Temporary Shelter","Food Pantry","Religious Institution","Community Center","School","Medical & Behavioral Health Facility","Library","Addiction Service","Salvation Army","Women Affiliated Service")
+
+services_map_df$Category <- factor(
+  services_map_df$Category,
+  levels = service_type_cols,
+  labels = service_y_labels
+)
+
+# Define the colors
+service_colors <- c(
+  "High Service Apartment" = "#742883",
+  "Temporary Shelter" = "#dfb9eb",
+  "Food Pantry" = "grey50",
+  "Religious Institution" = "grey50",
+  "Community Center" = "grey50",
+  "School" = "grey50",
+  "Medical & Behavioral Health Facility" = "#337537",
+  "Library" = "grey50",
+  "Addiction Service" = "#a7db6b",
+  "Salvation Army" = "grey50",
+  "Women Affiliated Service" = "grey50"
+)
+```
+
+
+```{r echo=FALSE, warning=FALSE}
+
+map_services_only <- ggplot() +
+  geom_sf(data = map_combined, 
+          color = neighbhorhood_border_color,
+          linewidth = 0.4,
+          aes(fill = clean_sites_per_thousand_bin,
+              text = paste0("Neighborhood: ", NAME, "<br>",
+                            "Sites/1k residents: ", clean_sites_per_thousand_residents,"\n",
+                            "Services: ", service_count))) +
+  geom_sf(data = pdx_water_clipped, fill = river_color, color = NA, linewidth = 0.1) +
+  geom_sf(data = pdx_highways_clipped, color = road_color, linewidth = 0.4) + 
+  scale_fill_manual(values = custom_blues, na.value = na_color) +
+  geom_sf(data = services_map_df, aes(color = Category, text = paste0("Name: ",name,"\n",   "Service Type: ",Category)), size = 1) +
+  scale_color_manual(name = "Service Type",values = service_colors) +
+  coord_sf(xlim = st_bbox(map_combined)[c(1,3)], 
+           ylim = st_bbox(map_combined)[c(2,4)]) +
+  labs(fill = "Clean Sites\nPer Thousand Residents") +
+  guides(color="none") +
+  theme_minimal() +
+  theme(
+    panel.grid.major = element_blank(),
+    axis.text = element_blank(),
+    axis.title = element_blank(),
+    panel.background = element_rect(fill=na_color),
+    plot.title = ggtext::element_markdown(size = 12, face = "bold"),
+  ) +
+  annotate("text", x = -13675000, y = 5723000, label = "Willamette River", size = 3, color = river_color, vjust = 0, hjust = 1) +
+  geom_segment(aes(x = -13670500, xend= -13669500, y = 5723000, yend = 5720000), color = river_color) +
+  annotate("text", x = -13656000, y = 5719200, label = "I5", size = 3, color = road_color, vjust = 0, hjust = 1) +
+  annotate("text", x = -13641000, y = 5712800, label = "I205", size = 3, color = road_color, vjust = 0, hjust = 1) +
+  annotate("text", x = -13635000, y = 5707000, label = "I84", size = 3, color = road_color, vjust = 0, hjust = 1) +
+  annotate("text", x = -13635000, y = 5723000, label = "^\nN", size = 4, color = road_color, vjust = 0, hjust = 1, fontface = "bold") +
+  theme_minimal() +
+  theme(
+    panel.grid.major = element_blank(),
+    axis.text = element_blank(),
+    axis.title = element_blank(),
+    panel.background = element_rect(fill=na_color),
+    plot.margin = margin(t = 20, r = 10, b = 10, l = 10)
+  ) 
+
+p <- ggplotly(map_services_only, tooltip = "text")
+
+p <- p %>% layout(
+  title = list(
+        text = "Portland Neighborhoods showing <span style='color:#742883;'><b>Apartments</b></span>, <span style='color:#dfb9eb;'><b>Temporary Shelters</b></span>,<br><span style='color:#337537;'><b>Health Care Services</b></span>, and <span style='color:#a7db6b;'><b>Addiction Services</b></span>",
+        x = 0,
+        xanchor = 'left',
+        xref = 'paper',
+        pad = list(l=0),
+        font = list(size = 18)
+    ),
+    # Add caption for extra context
+    annotations = list(
+        x = 0,    
+        y = -0.01,
+        text = "Clean Sites are homeless encampments reported to and removed by Portland’s Impact Reduction Program<br>Data shows all clean sites from 2024 & 2025", 
+        showarrow = F, 
+        xref = 'paper', 
+        yref = 'paper', 
+        xanchor = 'left',
+        yanchor = 'top', 
+        align = 'left',
+        font = list(size = 10)
+    ),
+    margin = list(t = 60, b = 40)
+)
+
+p
+```

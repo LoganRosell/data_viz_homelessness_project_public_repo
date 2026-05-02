@@ -1,0 +1,654 @@
+"name","address","max_people","service_provider","pods_spots","notes","referral","shelter_organizers","type_of_units","address_clean","lat","lon","likely_food_source","likely_religious","library_location","school_affiliated_location","salvation_army_location","vetran_affiliated_location","women_affiliated_location","community_center","addiction_services","healthcare_services","shelter_services","apartment_services","neighborhood"
+"Beatrice Morrow","3340 NE Martin Luther
+ King Jr. Blvd","20.0",NA,NA,NA,NA,NA,NA,"3340 NE Martin Luther King Jr Blvd",45.547379,-122.661469,0,0,0,0,0,0,0,0,0,0,0,1,"ELIOT"
+"Salvation Army McMinnville Community Center","1950 N.W. 2nd Street, McMinnville, Oregon",NA,"Salvation Army",NA,"Day Center",NA,"Non-profit",NA,"1950 NW 2nd Street McMinnville Oregon",45.208830360886,-123.223604049172,0,0,0,0,1,1,0,1,0,0,0,0,NA
+"A Safe Place Family Justice Center","256 Warner Milne Rd, Oregon City, OR 97045","50",NA,"50","The shelter is for those suffering family violence, sexual violence, stalking, or abuse against older adults and people with disabilities","Clackamas Women’s Services 24-hour crisis line: 503-654-2288","Clackamas County","Estimated","256 Warner Milne Rd Oregon City OR 97045",45.33622259057,-122.596771299186,0,0,0,0,0,0,0,0,0,0,1,0,NA
+"Father's Heart Ministry Day SHelter","603 12th St, Oregon City, OR 97045",NA,NA,NA,NA,"N/A","Clackamas County",NA,"603 12th St Oregon City OR 97045",45.35991705738,-122.601046237443,0,1,0,0,0,0,0,0,0,0,1,0,NA
+"Veteran's VIllage","11490 SE Jennifer St, Clackamas, OR 97015","80",NA,"80","503-655-8575    ","503-655-8575    ","Clackamas County","Estimated","11490 SE Jennifer St Clackamas OR 97015",45.402628008929,-122.545427616008,0,0,0,0,0,1,0,0,0,0,1,0,NA
+"Coda Residential - Tigard","10362 SW McDonald St, Portland, OR 97224","27",NA,"27",NA,NA,"Independent (County Health regulates)",NA,"10362 SW McDonald St Portland OR 97224",45.418196723526,-122.783958475471,0,0,0,0,0,0,0,0,0,0,0,1,NA
+"Good Roots Community Church","1908 SE Courtney Rd.
+ Milwaukie, OR 97222",NA,NA,NA,NA,NA,NA,NA,"1908 SE Courtney Rd Milwaukie OR 97222",45.421814939669,-122.643837613353,0,1,0,0,0,0,0,0,0,0,0,0,NA
+"Cascadia Behavioral Healthcare, Inc. - Clackamas Lake Road","7525 SE Lake Rd., Milwaukie, OR",NA,NA,NA,NA,NA,"Independent (County Health regulates)",NA,"7525 SE Lake Rd Milwaukie OR",45.423191667266,-122.586383355123,0,0,0,0,0,0,0,0,0,1,0,0,NA
+"Turning Point Church","13333 SE Rusk Rd
+ Milwaukie, OR 97222",NA,NA,NA,NA,NA,NA,NA,"13333 SE Rusk Rd Milwaukie OR 97222",45.426882135415,-122.601944945102,0,1,0,0,0,0,0,0,0,0,0,0,NA
+"Just Compassion of East Washington County","12280 SW Hall Blvd, Portland, OR 97223","60","Just Compassion","60","Day Center; open 10 am to 2 pm, Tuesday, Wednesday and Thursday. Showers and laundry are offered on the first Sunday of the month from 1:00 to 3:00 pm. Contact Just Compassion for further information. 503-624-4666; In March 2024, added 60 shelter beds. Referrals through Community Connect, 503-640-3263 or email communityconnect@caowash.org.","Day Center; open 10 am to 2 pm, Tuesday, Wednesday and Thursday. Showers and laundry are offered on the first Sunday of the month from 1:00 to 3:00 pm. Contact Just Compassion for further information. 503-624-4666","Washington County",NA,"12280 SW Hall Blvd Portland OR 97223",45.431269977908,-122.764451523667,0,0,0,0,0,0,0,0,0,0,0,1,NA
+"New Narrative - Spring Creek Center (Tigard clinic)","8915 SW Center St., Tigard, OR",NA,NA,NA,NA,NA,"Independent (County Health regulates)",NA,"8915 SW Center St Tigard OR",45.433711249118,-122.768367967926,0,0,0,0,0,0,0,0,0,1,0,0,NA
+"Salvation Army Tabernacle Community Center","8495 SE Monterey Ave, Happy Valley, Oregon",NA,"Salvation Army",NA,"Day Center",NA,"Non-profit",NA,"8495 SE Monterey Ave Happy Valley Oregon",45.438507122657,-122.576173107408,0,0,0,0,1,1,0,1,0,0,0,0,NA
+"Salvation Army Clackamas Free Food Market","8495 SE Monterey Ave
+ Happy Valley , OR 97086",NA,NA,NA,NA,NA,NA,NA,"8495 SE Monterey Ave Happy Valley OR 97086",45.438507122657,-122.576173107408,1,0,0,0,1,1,0,0,0,0,0,0,NA
+"SVDP Christ the King","7414 SE Michael Dr
+ Milwaukie, OR 97222",NA,NA,NA,NA,NA,NA,NA,"7414 SE Michael Dr Milwaukie OR 97222",45.438667510375,-122.586627519963,1,1,0,0,0,0,0,0,0,0,0,0,NA
+"Town Center","11475 SE 85th Ave, Happy Valley, Or","60.0",NA,NA,NA,NA,NA,NA,"11475 SE 85th Ave Happy Valley Or",45.439459013492,-122.576601087384,0,0,0,0,0,0,0,0,0,0,0,1,NA
+"Good Neighbor Center","11130 SW Greenburg Rd, Tigard, OR 97223","9",NA,"9",NA,"Link: https://www.washingtoncountyor.gov/housing/homeless-services-division/documents/shelter-update-and-referral-process/download?inline","Washington County",NA,"11130 SW Greenburg Rd Tigard OR 97223",45.439796133637,-122.779252120657,0,0,0,0,0,0,0,0,0,0,0,1,NA
+"Union Gospel Mission - Thrift Store","11611 SW Pacific Highway, 
+Tigard, OR",NA,"Union Gospel Mission",NA,"(503) 640-6689",NA,"Washington County",NA,"11611 SW Pacific Highway Tigard OR",45.439817214124,-122.753550942407,0,1,0,0,0,0,0,0,0,0,0,0,NA
+"Chez Ami","8358 SE Causey Ave, Happy Valley, Or","40.0",NA,NA,NA,NA,NA,NA,"8358 SE Causey Ave Happy Valley Or",45.440812984221,-122.577426788666,0,0,0,0,0,0,0,0,0,0,0,1,NA
+"Outside In - Milwaukie High School Based Health Ctr","2301 SE Willard St
+ Milwaukie, OR 97222",NA,NA,NA,NA,NA,NA,NA,"2301 SE Willard St Milwaukie OR 97222",45.441149014719,-122.637378602585,0,0,0,1,0,0,0,0,0,1,0,0,NA
+"Tigard ODHS Free Food Market","10777 SW Cascade Ave..
+ Tigard, OR 97223",NA,NA,NA,NA,NA,NA,NA,"10777 SW Cascade Ave Tigard OR 97223",45.44227780562,-122.782504802003,1,0,0,0,0,0,0,0,0,0,0,0,NA
+"Family Promise of Tualatin","11460 Pacific Hwy W, Tigard, OR 97223","100",NA,"70",NA,"Link: https://www.washingtoncountyor.gov/housing/homeless-services-division/documents/shelter-update-and-referral-process/download?inline","Washington County",NA,"11460 Pacific Hwy W Tigard OR 97223",45.442347762641,-122.745926599335,0,0,0,0,0,0,0,0,0,0,0,1,NA
+"Feed the Hungry, Inc","2036 SE Jefferson
+ Milwaukie, OR 97222",NA,NA,NA,NA,NA,NA,NA,"2036 SE Jefferson Milwaukie OR 97222",45.443115325385,-122.640348729976,1,0,0,0,0,0,0,0,0,0,0,0,NA
+"Pacific Crest Trail Detox","10600 SE McLoughlin Blvd suite 207, Milwaukie, OR 97222",NA,NA,NA,NA,NA,NA,NA,"10600 SE McLoughlin Blvd  Milwaukie OR 97222",45.445897027592,-122.642431549096,0,0,0,0,0,0,0,0,1,0,0,0,NA
+"Tigard UMC- Bethlehem House of Bread","9055 SW Locust
+ Tigard, OR 97223",NA,NA,NA,NA,NA,NA,NA,"9055 SW Locust Tigard OR 97223",45.44713863891,-122.770082737678,0,1,0,0,0,0,0,0,0,0,0,0,NA
+"Capitol Hill Library","10723 SW Capitol Highway Portland, OR 97219",NA,NA,NA,NA,NA,NA,NA,"10723 SW Capitol Highway Portland OR 97219",45.448042166162,-122.725430327805,0,0,1,0,0,0,0,0,0,0,0,0,"WEST PORTLAND PARK"
+"School Pantry at Wichita Family Support Center (NCSD)","6031 SE King Rd
+ Milwaukie, OR 97222",NA,NA,NA,NA,NA,NA,NA,"6031 SE King Rd Milwaukie OR 97222",45.448497345414,-122.601322253515,1,0,0,1,0,0,0,0,0,0,0,0,NA
+"Esther's Pantry","10202 SE 32nd Ave., Suite 601
+ Milwaukie, OR 97222",NA,NA,NA,NA,NA,NA,NA,"10202 SE 32nd Ave Milwaukie OR 97222",45.449584687804,-122.629014971959,1,0,0,0,0,0,0,0,0,0,0,0,"ARDENWALD-JOHNSON CREEK"
+"Hillside Free Food Market","10203 SE Hillside Ct.
+ Milwaukie, OR 97222",NA,NA,NA,NA,NA,NA,NA,"10203 SE Hillside Ct Milwaukie OR 97222",45.449681895237,-122.630995124829,1,0,0,0,0,0,0,0,0,0,0,0,"ARDENWALD-JOHNSON CREEK"
+"Clackamas Service Center","8800 SE 80th Ave, Portland, OR 97206",NA,"Clackamas Service Center (Non profit)",NA,"CSC requires photo ID or another form of ID validation for mail pick-up. Other forms of validation may include an online mugshot, verification with another trusted service provider, etc.
+",NA,NA,NA,"8800 SE 80th Ave Portland OR 97206",45.46021729962,-122.58107098871,0,0,0,0,0,0,0,0,0,0,0,0,NA
+"SVDP St Louise","8101 SE Cornwell
+ Portland, OR 97206",NA,NA,NA,NA,NA,NA,NA,"8101 SE Cornwell Portland OR 97206",45.460439461963,-122.580096089551,1,1,0,0,0,0,0,0,0,0,0,0,NA
+"Village at the Headwaters","3131 SW Marigold 
+ Portland, OR 97219","14.0",NA,NA,NA,NA,NA,NA,"3131 SW Marigold Portland OR 97219",45.461050335067,-122.709083018223,0,0,0,0,0,0,0,0,0,0,0,1,"MULTNOMAH"
+"Sellwood Center","1724 SE Tenino St 
+ Portland, OR 97202","110.0",NA,NA,NA,NA,NA,NA,"1724 SE Tenino St Portland OR 97202",45.463418138895,-122.646466848742,0,0,0,0,0,0,0,0,0,0,0,1,"SELLWOOD-MORELAND"
+"Multnomah Safe Rest Village","2731 SW Multnomah Blvd., Portland, OR","100","All Good NW","100",NA,"Referrals are made through the Street Services Coordination Center(SSCC). Contact SSCC staff by calling 311 or visiting https://www.portland.gov/sscc/homelessoutreach.","City","Alternative - Pods","2731 SW Multnomah Blvd Portland OR",45.466676184659,-122.704067371182,0,0,0,0,0,0,0,0,0,0,1,0,"MULTNOMAH"
+"Sellwood Moreland Library","7860 SE 13th Avenue, Portland, OR 97202",NA,NA,NA,NA,NA,NA,NA,"7860 SE 13th Avenue Portland OR 97202",45.467525019994,-122.652766351892,0,0,1,0,0,0,0,0,0,0,0,0,"SELLWOOD-MORELAND"
+"Neighborhood House Free Food Market","3445 SW Moss Street
+ Portland, OR 97219",NA,NA,NA,NA,NA,NA,NA,"3445 SW Moss Street Portland OR 97219",45.4676932867,-122.712459500279,1,0,0,0,0,0,0,0,0,0,0,0,"MULTNOMAH"
+"Multnomah Arts Center","7688 SW Capitol Highway, Portland, OR 97219",NA,NA,NA,NA,NA,NA,NA,"7688 SW Capitol Highway Portland OR 97219",45.46796075323,-122.710103012021,0,0,0,0,0,0,0,1,0,0,0,0,"MULTNOMAH"
+"Vose Elementary School Free Food Market","11350 SW Denney Rd.
+ Beaverton, OR 97008",NA,NA,NA,NA,NA,NA,NA,"11350 SW Denney Rd Beaverton OR 97008",45.468940681531,-122.793766140376,1,0,0,1,0,0,0,0,0,0,0,0,NA
+"SVDP Holy Family","3732 SE Knapp St.
+ Portland, OR 97202",NA,NA,NA,NA,NA,NA,NA,"3732 SE Knapp St Portland OR 97202",45.470298046931,-122.623677711293,1,1,0,0,0,0,0,0,0,0,0,0,"EASTMORELAND"
+"School Pantry at Lane Middle School (SUN/Latino Network)","7200 SE 60th Ave
+ Portland, OR 97206",NA,NA,NA,NA,NA,NA,NA,"7200 SE 60th Ave Portland OR 97206",45.471281579449,-122.601662726422,1,0,0,1,0,0,0,0,0,0,0,0,"BRENTWOOD-DARLINGTON"
+"School Pantry at Kelly Elementary (SUN/Latino Network)","9015 SE Rural
+ Portland, OR 97266",NA,NA,NA,NA,NA,NA,NA,"9015 SE Rural Portland OR 97266",45.471790235244,-122.570543150683,1,0,0,1,0,0,0,0,0,0,0,0,"LENTS"
+"Country Squire Apartments","6732 SE 72nd Ave 
+ Portland, OR 97206","8.0",NA,NA,NA,NA,NA,NA,"6732 SE 72nd Ave Portland OR 97206",45.474218179227,-122.589039580239,0,0,0,0,0,0,0,0,0,0,0,1,"BRENTWOOD-DARLINGTON"
+"St Luke Lutheran Church EFB","4595 SW California St
+ Portland, OR 97219",NA,NA,NA,NA,NA,NA,NA,"4595 SW California St Portland OR 97219",45.475090944895,-122.724798416125,0,1,0,0,0,0,0,0,0,0,0,0,"MAPLEWOOD"
+"Francis Center","6535 SE 82nd Ave
+ Portland, OR 97266",NA,NA,NA,NA,NA,NA,NA,"6535 SE 82nd Ave Portland OR 97266",45.47532941004,-122.579399469578,1,0,0,0,0,0,0,0,0,0,0,0,"BRENTWOOD-DARLINGTON"
+"Southwest Community Center","6820 SW 45th Avenue, Portland, OR 97219",NA,NA,NA,NA,NA,NA,NA,"6820 SW 45th Avenue Portland OR 97219",45.475754917355,-122.722074297593,0,0,0,0,0,0,0,1,0,0,0,0,"MULTNOMAH"
+"Springwater Commons","6340 SE 128th Ave 
+ Portland, OR 97236","9.0",NA,NA,NA,NA,NA,NA,"6340 SE 128th Ave Portland OR 97236",45.477073660573,-122.532058168257,0,0,0,0,0,0,0,0,0,0,0,1,"PLEASANT VALLEY/POWELLHURST-GILBERT"
+"Watershed","6388 SW Capitol 
+ Highway Portland, OR 
+ 97239","40.0",NA,NA,NA,NA,NA,NA,"6388 SW Capitol Highway Portland OR 97239",45.477644030693,-122.697483553876,0,0,0,0,0,0,0,0,0,0,0,1,"HILLSDALE"
+"Path Home","6220 SE 92nd Ave, Portland, OR","40","Path Home","17","Family shelter","If you are a family seeking shelter, please call 211 or text your zip code to 898211.  
+","County","Motel","6220 SE 92nd Ave Portland OR",45.478017025384,-122.568455721516,0,0,0,0,0,0,0,0,0,0,1,0,"LENTS"
+"Woodstock Hot Meals","4033 SE Woodstock Blvd
+ Portland, OR 97202",NA,NA,NA,NA,NA,NA,NA,"4033 SE Woodstock Blvd Portland OR 97202",45.479578825403,-122.621148555829,1,0,0,0,0,0,0,0,0,0,0,0,"WOODSTOCK"
+"Woodstack Community Center","5905 SE 43rd Avenue, Portland, OR 97206",NA,NA,NA,NA,NA,NA,NA,"5905 SE 43rd Avenue Portland OR 97206",45.479776973594,-122.6188084961,0,0,0,0,0,0,0,1,0,0,0,0,"WOODSTOCK"
+"SVDP St Peter","5905 SE 87th ave bldg B
+ Portland, OR 97266",NA,NA,NA,NA,NA,NA,NA,"5905 SE 87th ave Portland OR 97266",45.479950836875,-122.573401281106,1,1,0,0,0,0,0,0,0,0,0,0,"LENTS"
+"SVDP Our Lady of Sorrows","5221 SE Knight St
+ Portland, OR 97206-5922",NA,NA,NA,NA,NA,NA,NA,"5221 SE Knight St Portland OR 97206",45.480261908602,-122.608164233439,1,1,0,0,0,0,0,0,0,0,0,0,"WOODSTOCK"
+"Reedway Safe Rest Village","10550 SE Reedway St. Portland, OR 97266","150","Urban Alchemy","120",NA,"Referrals are made through the Street Services Coordination Center(SSCC). Contact SSCC staff by calling 311 or visiting https://www.portland.gov/sscc/homelessoutreach.","City","Alternative - Pods","10550 SE Reedway St Portland OR 97266",45.4807243382,-122.553301575851,0,0,0,0,0,0,0,0,0,0,1,0,"LENTS"
+"SVDP St Cecilia (Beaverton)","5105 SW Franklin Ave
+ Beaverton, OR 97005",NA,NA,NA,NA,NA,NA,NA,"5105 SW Franklin Ave Beaverton OR 97005",45.482518526485,-122.802149300837,1,1,0,0,0,0,0,0,0,0,0,0,NA
+"Faith Cafe","5150 SW Watson Ave
+ Beaverton, OR 97005-5381",NA,NA,NA,NA,NA,NA,NA,"5150 SW Watson Ave Beaverton OR 97005",45.482700120417,-122.806717102792,0,1,0,0,0,0,0,0,0,0,0,0,NA
+"Beaverton Temporary Shelter","12350 SW 5th St., Beaverton, OR","40","Just Compassion","40","Will close when permenent shelter opens","Link: Microsoft Word - 2020.21 Winter Shelter Referral.Enrollment Flowchart_Contacts.docx","City of Beaverton",NA,"12350 SW 5th St Beaverton OR",45.483100523931,-122.804185851852,0,0,0,0,0,0,0,0,0,0,1,1,NA
+"Beyer Court","9305 SE Harold 
+ Portland, OR 97266","5.0",NA,NA,NA,NA,NA,NA,"9305 SE Harold Portland OR 97266",45.483139080686,-122.567699590031,0,0,0,0,0,0,0,0,0,0,0,1,"LENTS"
+"Beaverton First United Methodist Free Food Market","12555 SW 4th Street
+ Beaverton, OR 97005",NA,NA,NA,NA,NA,NA,NA,"12555 SW 4th Street Beaverton OR 97005",45.484445190748,-122.806029954369,1,0,0,0,0,0,0,0,0,0,0,0,NA
+"HomePlate Youth Services","12685 SW 4th St, Beaverton, OR 97005",NA,"Home Plate",NA,"Open offers drop-in services and street outreach for young people age 24 years and younger experiencing homelessness; - 503-320-8965","Link: https://www.washingtoncountyor.gov/housing/homeless-services-division/documents/shelter-update-and-referral-process/download?inline","Washington County",NA,"12685 SW 4th St Beaverton OR 97005",45.484526327571,-122.807325964238,0,0,0,0,0,0,0,0,0,0,1,0,NA
+"School Pantry at Lent Elementary School (SUN/IRCO)","5105 SE 97th Ave
+ Portland, OR 97266",NA,NA,NA,NA,NA,NA,NA,"5105 SE 97th Ave Portland OR 97266",45.485421095735,-122.564215232881,1,0,0,1,0,0,0,0,0,0,0,0,"LENTS"
+"Willamette Center","5120 SE Milwaukie, Portland, Or","120","TPI","120","Open 24/7 for women and couples in SE Portland.","https://www.tprojects.org/shelter-access-pre-screening-form","County","Congregate","5120 SE Milwaukie Portland Or",45.485729340224,-122.649204965052,0,0,0,0,0,0,0,0,0,0,1,0,"SELLWOOD-MORELAND"
+"Salvation Army Veteran's Service Center","14825 SW Farmington Road, Beaverton, Oregon",NA,"Salvation Army",NA,"Day Center",NA,"Non-profit",NA,"14825 SW Farmington Road Beaverton Oregon",45.485869485645,-122.829440107024,0,0,0,0,1,1,0,0,0,0,0,0,NA
+"Beaverton Veteran's Shelter","14825 SW Farmington Rd, Beaverton, OR 97007","58",NA,"58",NA,"Link: https://www.washingtoncountyor.gov/housing/homeless-services-division/documents/shelter-update-and-referral-process/download?inline","Washington County",NA,"14825 SW Farmington Rd Beaverton OR 97007",45.485869485645,-122.829440107024,0,0,0,0,0,1,0,0,0,0,1,1,NA
+"Beaverton Perment Shelter","11380 SW Beaverton Hillsdale Hwy, Beaverton, OR","0","Open Door","0","Est opening July 2024 (60 spaces and people)","Link: https://www.washingtoncountyor.gov/housing/homeless-services-division/documents/shelter-update-and-referral-process/download?inline","City of Beaverton",NA,"11380 SW Beaverton Hillsdale Hwy Beaverton OR",45.48594182147,-122.794121784528,0,0,0,0,0,0,0,0,0,0,1,0,NA
+"72Foster","5005 SE 72nd Ave,
+ Portland, OR 97206","20.0",NA,NA,NA,NA,NA,NA,"5005 SE 72nd Ave Portland OR 97206",45.486333298258,-122.589376029833,0,0,0,0,0,0,0,0,0,0,0,1,"MT. SCOTT-ARLETA"
+"Gresham Village Square","1625 SE Roberts Dr 
+ Gresham OR 97080","4.0",NA,NA,NA,NA,NA,NA,"1625 SE Roberts Dr Gresham OR 97080",45.487372612342,-122.414993216477,0,0,0,0,0,0,0,0,0,0,0,1,NA
+"Leander Court","4620 SE 122nd Ave 
+ Portland, OR 97230","11.0",NA,NA,NA,NA,NA,NA,"4620 SE 122nd Ave Portland OR 97230",45.488917019912,-122.537116037,0,0,0,0,0,0,0,0,0,0,0,1,"POWELLHURST-GILBERT"
+"Kah San Chako Haws","9707 SE Holgate Blvd 
+ Portland, OR 97266","9.0",NA,NA,NA,NA,NA,NA,"9707 SE Holgate Blvd Portland OR 97266",45.490235451372,-122.56405254014,0,0,0,0,0,0,0,0,0,0,0,1,"LENTS"
+"Lents Village","10325 SE Holgate 
+ Portland, OR 97266","10.0",NA,NA,NA,NA,NA,NA,"10325 SE Holgate Portland OR 97266",45.49042693595,-122.556319396271,0,0,0,0,0,0,0,0,0,0,0,1,"LENTS"
+"Holgate Library","7905 SE Holgate Boulevard, Portland, OR 97206",NA,NA,NA,NA,NA,NA,NA,"7905 SE Holgate Boulevard Portland OR 97206",45.490524962307,-122.58226817594,0,0,1,0,0,0,0,0,0,0,0,0,"FOSTER-POWELL"
+"Marie Equi Day Center","4434 SE 25th Ave, Portland, OR",NA,"Mari Equi",NA,"Community health services; housing services. Trans and queer focus.",NA,"County",NA,"4434 SE 25th Ave Portland OR",45.490647254275,-122.640289972834,0,0,0,0,0,0,0,1,0,1,1,0,"BROOKLYN"
+"Laurelwood","6130 SE Foster Rd, Portland, Or","120","Transition Projects","120","Partially funded by City through PHB contract with TPI. ","Link: https://www.tprojects.org/community-partner-shelter-referral-form. Referrals through resource center (walk up placement), deflection program (rare) groups, online self and partner referrals, or can reach out via email or text 971-517-8608.","County","Congregate","6130 SE Foster Rd Portland Or",45.490816065804,-122.600089275558,0,0,0,0,0,0,0,0,0,0,1,0,"MT. SCOTT-ARLETA"
+"St Matthew Lutheran Pantry","10390 SW Canyon Rd
+ Beaverton, OR 97005",NA,NA,NA,NA,NA,NA,NA,"10390 SW Canyon Rd Beaverton OR 97005",45.491440685229,-122.783520772487,1,1,0,0,0,0,0,0,0,0,0,0,NA
+"My Father's House","5003 Powell Blvd, Gresham, OR 97030","28","My Father's Home","28",NA,"Link: https://www.familyshelter.org/","County","Family","5003 Powell Blvd Gresham OR 97030",45.492808989013,-122.482699967214,0,0,0,0,0,0,0,0,0,0,1,0,NA
+"Gladstone Square","12020 SE Gladstone 
+ St Portland, OR 97266","3.0",NA,NA,NA,NA,NA,NA,"12020 SE Gladstone St Portland OR 97266",45.492847294311,-122.539723311802,0,0,0,0,0,0,0,0,0,0,0,1,"POWELLHURST-GILBERT"
+"Groceries 4 Grout","4028 SE 34th Ave
+ Portland, OR 97202",NA,NA,NA,NA,NA,NA,NA,"4028 SE 34th Ave Portland OR 97202",45.49360045022,-122.629504978019,1,0,0,0,0,0,0,0,0,0,0,0,"CRESTON-KENILWORTH"
+"Gray's Landing","0650 SW Lowell St 
+ Portland, OR 97239","42.0",NA,NA,NA,NA,NA,NA,"0650 SW Lowell St Portland OR 97239",45.493696506831,-122.67148255495,0,0,0,0,0,0,0,0,0,0,0,1,"SOUTH PORTLAND"
+"School Pantry at Earl Boyles Elementary (SUN/IRCO)","10822 SE Bush St
+ Portland, OR 97266",NA,NA,NA,NA,NA,NA,NA,"10822 SE Bush St Portland OR 97266",45.4941103633,-122.552011098038,1,0,0,1,0,0,0,0,0,0,0,0,"LENTS/POWELLHURST-GILBERT"
+"Sacred Heart Villa","3911 SE Milwaukie 
+ Portland, OR 97202","12.0",NA,NA,NA,NA,NA,NA,"3911 SE Milwaukie Portland OR 97202",45.494199588659,-122.653047564744,0,0,0,0,0,0,0,0,0,0,0,1,"BROOKLYN"
+"Community Music Center","3350 SE Francis Street, Portland, OR 97202",NA,NA,NA,NA,NA,NA,NA,"3350 SE Francis Street Portland OR 97202",45.494562441248,-122.630486331242,0,0,0,0,0,0,0,1,0,0,0,0,"CRESTON-KENILWORTH"
+"LifeChange for Women and Children","3400 SW 103rd Ave, Beaverton, OR 97005","75","UGM","10",NA,"https://ugmportland.org/help-for-women","Washington County",NA,"3400 SW 103rd Ave Beaverton OR 97005",45.495050184194,-122.781793597518,0,0,0,0,0,0,1,0,0,0,0,1,NA
+"Kateri Park","3640 SE 28th Ave 
+ Portland, OR 97202","20.0",NA,NA,NA,NA,NA,NA,"3640 SE 28th Ave Portland OR 97202",45.496307972584,-122.637944548688,0,0,0,0,0,0,0,0,0,0,0,1,"CRESTON-KENILWORTH"
+"Esperanza Court","3611 SE 28th Ave 
+ Portland, OR 97202","14.0",NA,NA,NA,NA,NA,NA,"3611 SE 28th Ave Portland OR 97202",45.496718518202,-122.63816683676,0,0,0,0,0,0,0,0,0,0,0,1,"CRESTON-KENILWORTH"
+"Lilac Meadows","7740 SE Powell Blvd, Portland, Or","90","Our Just Future","39","The shelter is for families.","Call: 211 or visit 211info.org.","County","Motel","7740 SE Powell Blvd Portland Or",45.497012429636,-122.58310879701,0,0,0,0,0,0,0,0,0,0,1,0,"FOSTER-POWELL"
+"Catholic Charites","Catholic Charities of Oregon on 2740 SE Powell Boulevard, Suite 6, on the #9 bus line. The entrance is in the back of the building on the lower level of Clark Family Center.",NA,"Catholic Charites",NA,"Drop-in is open Monday through Friday between 10 am and 1 pm. Women may access drop-in services without an intake.",NA,NA,NA,"Catholic Charities of Oregon on 2740 SE Powell Boulevard  on the",45.497467273612,-122.637932562566,0,1,0,0,0,0,0,0,0,0,0,0,"CRESTON-KENILWORTH"
+"Howard House","2644 SE Powell Blvd 
+ Portland, OR 97202","12.0",NA,NA,NA,NA,NA,NA,"2644 SE Powell Blvd Portland OR 97202",45.49767610873,-122.638674612454,0,0,0,0,0,0,0,0,0,0,0,1,"CRESTON-KENILWORTH"
+"Central Church of Nazarene","9715 SE Powell Blvd, Portland, OR","100","Agape Village","100","Hours of Operation: 9PM - 6:30AM, Nightly (Line up begins no earlier than 8:00PM.)
+
+Phone Number: 503-760-6272","1st come 1st served check in at 7pm - intake is 6pm to 11pm except for certain instances (hospital etc)","City","Overnight Shelter","9715 SE Powell Blvd Portland OR",45.497888883342,-122.56370108694,0,1,0,0,0,0,0,0,0,0,1,0,"POWELLHURST-GILBERT"
+"SVDP St Ignatius","3400 SE 43rd Ave
+ Portland, OR 97206",NA,NA,NA,NA,NA,NA,NA,"3400 SE 43rd Ave Portland OR 97206",45.49796260218,-122.617829070714,1,1,0,0,0,0,0,0,0,0,0,0,"RICHMOND"
+"St Mark's Lutheran Church","5415 SE Powell Blvd
+ Portland, OR 97206",NA,NA,NA,NA,NA,NA,NA,"5415 SE Powell Blvd Portland OR 97206",45.497965829213,-122.606655323229,0,1,0,0,0,0,0,0,0,0,0,0,"SOUTH TABOR"
+"Briarwood","3302 SE 122nd Ave 
+ Portland, OR 97236","9.0",NA,NA,NA,NA,NA,NA,"3302 SE 122nd Ave Portland OR 97236",45.498375285183,-122.536855108355,0,0,0,0,0,0,0,0,0,0,0,1,"POWELLHURST-GILBERT"
+"Portland Open Bible Community Pantry","3223 SE 92nd Ave
+ Portland, OR 97266",NA,NA,NA,NA,NA,NA,NA,"3223 SE 92nd Ave Portland OR 97266",45.498712992062,-122.569243368958,1,0,0,0,0,0,0,0,0,0,0,0,"POWELLHURST-GILBERT"
+"Karibu Stabilization","2020 SE Powell Blvd, Portland, OR","20.0",NA,NA,NA,NA,NA,NA,"2020 SE Powell Blvd Portland OR",45.499150653136,-122.644953496123,0,0,0,0,0,0,0,0,0,0,0,1,"BROOKLYN"
+"Quest Center for Integrative Health","3231 SE 50th Ave, Portland, OR",NA,"Quest",NA,"Mental health services",NA,"Non-profit",NA,"3231 SE 50th Ave Portland OR",45.499164692824,-122.611524454603,0,0,0,0,0,0,0,0,0,1,0,0,"RICHMOND"
+"Centennial Neighborhood (proposal)","3130 SE 148th Ave, Portland, OR","96","Sunstone Way","96","specializing in services for adult men and women participants.","Participants are discouraged from lining up more than half an hour prior to opening. The site will use a “night after” reservation system. Participants will be guaranteed their bed from the previous night for the following evening. New participants will be registered and allocated remaining available beds.","City","Overnight Shelter","3130 SE 148th Ave Portland OR",45.499560989206,-122.509589364058,0,0,0,0,0,0,0,0,0,0,1,0,"CENTENNIAL"
+"Virginia Garcia Beaverton Free Food Mrkt","2725 SW Cedar Hill BLVD Suite 200
+ Beaverton, OR 97005",NA,NA,NA,NA,NA,NA,NA,"2725 SW Cedar Hill BLVD Beaverton OR 97005",45.50028958614,-122.808865719852,1,0,0,0,0,0,0,0,0,0,0,0,NA
+"Gresham Library","385 NW Miller Avenue, Gresham, OR 97030",NA,NA,NA,NA,NA,NA,NA,"385 NW Miller Avenue Gresham OR 97030",45.50032248511,-122.432920850084,0,0,1,0,0,0,0,0,0,0,0,0,NA
+"Clinton Triangle Temporary Alternative Shelter Site","1490 SE Gideon St., Portland, OR","199","Urban Alchemy","159",NA,"Referrals are made through the Street Services Coordination Center(SSCC). Contact SSCC staff by calling 311 or visiting https://www.portland.gov/sscc/homelessoutreach.","City","Alternative - Pods","1490 SE Gideon St Portland OR",45.501273328206,-122.651499091951,0,0,0,0,0,0,0,0,0,0,1,0,"HOSFORD-ABERNETHY"
+"Midland Commons","2830 SE 127th Ave 
+ Portland, OR 97236","22.0",NA,NA,NA,NA,NA,NA,"2830 SE 127th Ave Portland OR 97236",45.501501693158,-122.532209103244,0,0,0,0,0,0,0,0,0,0,0,1,"POWELLHURST-GILBERT"
+"Clinton Ridge","2730 SE 92nd Ave 
+ Portland, OR 97266","8.0",NA,NA,NA,NA,NA,NA,"2730 SE 92nd Ave Portland OR 97266",45.501940821066,-122.567563216466,0,0,0,0,0,0,0,0,0,0,0,1,"POWELLHURST-GILBERT"
+"Taggart Manor","8066 SE Taggart St., Portland, OR","23.0",NA,NA,NA,NA,NA,NA,"8066 SE Taggart St Portland OR",45.502024514369,-122.579730303297,0,0,0,0,0,0,0,0,0,0,0,1,"SOUTH TABOR"
+"Arbor Glen","2609 SE 145th Ave 
+ Portland, OR 97236","21.0",NA,NA,NA,NA,NA,NA,"2609 SE 145th Ave Portland OR 97236",45.502476005583,-122.514856216737,0,0,0,0,0,0,0,0,0,0,0,1,"CENTENNIAL"
+"Aloha Safe Rest Village","2270 SW 198th Ave, Beaverton, OR 97006","50","Aloha Church","30",NA,"Link: https://www.washingtoncountyor.gov/housing/homeless-services-division/documents/shelter-update-and-referral-process/download?inline","Washington County",NA,"2270 SW 198th Ave Beaverton OR 97006",45.503461004935,-122.880181047544,0,0,0,0,0,0,0,0,0,0,0,1,NA
+"Hill Park","2707 SW 1st Ave., Portland, OR","39.0",NA,NA,NA,NA,NA,NA,"2707 SW 1st Ave Portland OR",45.503514188111,-122.678896515946,0,0,0,0,0,0,0,0,0,0,0,1,"SOUTH PORTLAND"
+"Crescent Court","11514 SE Division St, Portland, OR","138.0",NA,NA,NA,NA,NA,NA,"11514 SE Division St Portland OR",45.503643981881,-122.545028972693,0,0,0,0,0,0,0,0,0,0,0,1,"POWELLHURST-GILBERT"
+"Cedar Commons","11450 SE Division St., Portland, OR","60.0",NA,NA,NA,NA,NA,NA,"11450 SE Division St Portland OR",45.503928337946,-122.545971517705,0,0,0,0,0,0,0,0,0,0,0,1,"POWELLHURST-GILBERT"
+"IRP Campsite Possessions Storage","515 SE Ivon St, Portland, Or",NA,"City of Portland",NA,NA,NA,"City",NA,"515 SE Ivon St Portland Or",45.503949627981,-122.660277962061,0,0,0,0,0,0,0,0,0,0,0,0,"HOSFORD-ABERNETHY"
+"Carolyn Gardens","13907 SE Division St, 
+ Portland, OR 97236","12.0",NA,NA,NA,NA,NA,NA,"13907 SE Division St Portland OR 97236",45.50430288329,-122.52070452204,0,0,0,0,0,0,0,0,0,0,0,1,"HAZELWOOD"
+"WeShine Avalon","2539 SE 19th Ave, Portland, OR","10","WeShine ","10","Serves Female-identifying adults, with priority for those who are also Black, Indigenous, or People of Color, those who are older or who have disabilities, and those who have been camping nearby.","Coordinated Access refers into the site","Independent",NA,"2539 SE 19th Ave Portland OR",45.504658742101,-122.646984928714,0,0,0,0,0,1,0,0,0,0,1,1,"HOSFORD-ABERNETHY"
+"Green Tree Court","2405 SE 142nd Ave 
+ Portland, OR 97233","7.0",NA,NA,NA,NA,NA,NA,"2405 SE 142nd Ave Portland OR 97233",45.504687612646,-122.517645462657,0,0,0,0,0,0,0,0,0,0,0,1,"HAZELWOOD"
+"Orchards at 82nd","8118 SE Division St,
+ Portland, OR 97206","12.0",NA,NA,NA,NA,NA,NA,"8118 SE Division St Portland OR 97206",45.50470538228,-122.57944783316,0,0,0,0,0,0,0,0,0,0,0,1,"SOUTH TABOR"
+"Richmond Place","4141 SE Division St, 
+ Portland, OR 97212","20.0",NA,NA,NA,NA,NA,NA,"4141 SE Division St Portland OR 97212",45.504988983974,-122.619736037506,0,0,0,0,0,0,0,0,0,0,0,1,"RICHMOND"
+"Willow Tree","311 NE Division St Gresham OR 97030","8.0",NA,NA,NA,NA,NA,NA,"311 NE Division St Gresham OR 97030",45.505025990077,-122.427265999106,0,0,0,0,0,0,0,0,0,0,0,1,NA
+"Lincoln Woods","2333 SE 130th Ave 
+ Portland, OR 97233","14.0",NA,NA,NA,NA,NA,NA,"2333 SE 130th Ave Portland OR 97233",45.50508629787,-122.530271877782,0,0,0,0,0,0,0,0,0,0,0,1,"MILL PARK"
+"Tualatin Valley Gleaners","9100 SW Wilshire Street
+ Distribution only
+ Portland, OR 97078",NA,NA,NA,NA,NA,NA,NA,"9100 SW Wilshire Street Portland OR 97078",45.505923985274,-122.770379959964,0,0,0,0,0,1,0,0,0,0,0,0,NA
+"SW Naito Village","2185 SW Naito Parkway, Portland, OR","55","All Good NW","55","Will expand to approx 55 units in Summer 2025","Referrals are made through the Street Services Coordination Center(SSCC). Contact SSCC staff by calling 311 or visiting https://www.portland.gov/sscc/homelessoutreach.","City","Alternative - Pods","2185 SW Naito Parkway Portland OR",45.50681250892,-122.677887167166,0,0,0,0,0,0,0,0,0,0,1,0,"PORTLAND DOWNTOWN"
+"The Vera Apartments","2045 SW River 
+ Parkway","80.0",NA,NA,NA,NA,NA,NA,"2045 SW River Parkway",45.507076035955,-122.674614369252,0,0,0,0,0,0,0,0,0,0,0,1,"PORTLAND DOWNTOWN"
+"Holy Trinity Food Closet","13715 SW Walker Rd
+ Beaverton, OR 97005",NA,NA,NA,NA,NA,NA,NA,"13715 SW Walker Rd Beaverton OR 97005",45.507231184983,-122.816925674126,1,1,0,0,0,0,0,0,0,0,0,0,NA
+"School Pantry at Cherry Park Elementary School (SUN/MFS)","1930 SE 104th Ave
+ Portland, OR 97216",NA,NA,NA,NA,NA,NA,NA,"1930 SE 104th Ave Portland OR 97216",45.508596429372,-122.555163196547,1,0,0,1,0,0,0,0,0,0,0,0,"HAZELWOOD"
+"New Narrative - Mill Park Center (Portland clinic)","1952 SE 122nd Ave, Portland, OR",NA,NA,NA,NA,NA,"Independent (County Health regulates)",NA,"1952 SE 122nd Ave Portland OR",45.508869930873,-122.537277388637,0,0,0,0,0,0,0,0,0,1,0,0,"MILL PARK"
+"Salvation Army Hillsboro Community Center","1440 SE 21st Avenue, Hillsboro, Oregon",NA,"Salvation Army",NA,"Day Center",NA,"Non-profit",NA,"1440 SE 21st Avenue Hillsboro Oregon",45.508881749357,-122.960249009989,0,0,0,0,1,1,0,1,0,0,0,0,NA
+"Sobering & Crisis Stabilization Center","1901 SE Grand Ave, Portland, OR",NA,NA,NA,"Not open yet. Planned opening in 2027. Will have up to 50 sobering beds.","Police, PSR, Project Respond, CHAT, 4D Receovery, MHAAO drop off","County ",NA,"1901 SE Grand Ave Portland OR",45.509022439601,-122.661493505659,0,0,0,0,0,0,0,0,1,0,0,0,"HOSFORD-ABERNETHY"
+"Central City Concern - Puentes","1949 SE 122nd Avenue, Portland, Oregon",NA,NA,NA,NA,NA,"Independent (County Health regulates)",NA,"1949 SE 122nd Avenue Portland Oregon",45.509173271949,-122.538201242005,0,0,0,0,0,0,0,0,0,1,0,0,"MILL PARK"
+"Harrison Village","1818 SE 82nd, Portland, Or","50","N/A","38","Estimated open in Dec 2026","N/A","County","Congregate","1818 SE 82nd Portland Or",45.50975233573,-122.578182920151,0,0,0,0,0,0,0,0,0,0,1,0,"MONTAVILLA"
+"School Pantry at Mill Park (SUN/IRCO)","1900 SE 117th Ave
+ Portland, OR 97216",NA,NA,NA,NA,NA,NA,NA,"1900 SE 117th Ave Portland OR 97216",45.509784689876,-122.541500275275,1,0,0,1,0,0,0,0,0,0,0,0,"MILL PARK"
+"Market Street","120 SE Market St, Portland, Or","80","Sunstone Way","80","Hours: Intake Reservations: Monday-Friday 9am-5pm. Shelter: 24 hours per day / 7 days per week; County closing in Mach 2026.","Call: (971) 428-5497","County","Congregate","120 SE Market St Portland Or",45.510493715066,-122.664155262832,0,0,0,0,0,0,0,0,0,0,1,0,"HOSFORD-ABERNETHY"
+"Free Food Market @ South Park Blocks","1914 SW Park Ave
+ Portland, OR 97201",NA,NA,NA,NA,NA,NA,NA,"1914 SW Park Ave Portland OR 97201",45.510511400881,-122.685081689938,1,0,0,0,0,0,0,0,0,0,0,0,"PORTLAND DOWNTOWN"
+"Bridger Elementary School Free Food Market (SUN/Latino Network)","7910 SE Market St
+ Portland, OR 97215",NA,NA,NA,NA,NA,NA,NA,"7910 SE Market St Portland OR 97215",45.510667597647,-122.581882189299,1,0,0,1,0,0,0,0,0,0,0,0,"MONTAVILLA"
+"Alpha","18088 SE Market St, Gresham, Or","22.0",NA,NA,NA,NA,NA,NA,"18088 SE Market St Gresham Or",45.512089126516,-122.476586458495,0,0,0,0,0,0,0,0,0,0,0,1,NA
+"Hawthorne Holds Pickup","3557 SE Hawthorne Blvd, Portland, OR 97214",NA,NA,NA,NA,NA,NA,NA,"3557 SE Hawthorne Blvd Portland OR 97214",45.512345654663,-122.627442526923,0,0,0,0,0,0,0,1,0,0,0,0,"SUNNYSIDE"
+"Clark Center Annex","1437 SE MLK Jr. Blvd 
+ Portland, OR 97214","10.0",NA,NA,NA,NA,NA,NA,"1437 SE MLK Jr Blvd Portland OR 97214",45.51246627025,-122.662141091499,0,0,0,0,0,0,0,0,0,0,0,1,"BUCKMAN"
+"Coda Residential - Gresham","1427 SE 182nd Ave, Portland, OR 97233","45",NA,"45",NA,NA,"Independent (County Health regulates)",NA,"1427 SE 182nd Ave Portland OR 97233",45.512574145343,-122.477018294147,0,0,0,0,0,0,0,0,0,0,0,1,NA
+"Clark Center","1431 SE Martin Luther King Blvd., Portland, Or","90","TPI","90","abstinence only with UA and breathalyzer, case management required - engagement focused men only","Link: https://www.tprojects.org/shelter-access-pre-screening-form","County","Congregate","1431 SE Martin Luther King Blvd Portland Or",45.5126263646,-122.662159615505,0,0,0,0,0,0,0,0,0,0,1,0,"BUCKMAN"
+"Wy'East","1415 SE 122nd S, Portland, Or","90","Do Good Multnomah","90","For veterans. County planning to close this one down in March 2026","Link: https://www.dogoodmultnomah.org/shelter","County","Congregate","1415 SE 122nd S Portland Or",45.513405169134,-122.538065036078,0,0,0,0,0,0,0,0,0,0,1,0,"MILL PARK"
+"12th Avenue Terrace","1515 SW 12th Ave 
+ Portland, OR 97201","118.0",NA,NA,NA,NA,NA,NA,"1515 SW 12th Ave Portland OR 97201",45.514853184817,-122.687704638898,0,0,0,0,0,0,0,0,0,0,0,1,"PORTLAND DOWNTOWN"
+"Clay St Table HomePDX Meals (First Christian)","1314 SW Park Ave
+ Portland , OR 97201",NA,NA,NA,NA,NA,NA,NA,"1314 SW Park Ave Portland OR 97201",45.515104264726,-122.682741043476,1,1,0,0,0,0,0,0,0,0,0,0,"PORTLAND DOWNTOWN"
+"James Hawthorne","15808 SW 13th Ave 
+ Portland, OR 97201","9.0",NA,NA,NA,NA,NA,NA,"15808 SW 13th Ave Portland OR 97201",45.515167576857,-122.688221776151,0,0,0,0,0,0,0,0,0,0,0,1,"PORTLAND DOWNTOWN"
+"School Pantry at David Douglas High (SUN/MFS)","13030 SE Taylor Ct
+ Aquatic Center
+ Portland, OR 97233",NA,NA,NA,NA,NA,NA,NA,"13030 SE Taylor Ct Portland OR 97233",45.515381370445,-122.529746500091,1,0,0,1,0,0,0,0,0,0,0,0,"HAZELWOOD"
+"SunnySide Shower Project","3520 SE Yamhill St, Portland, OR",NA,"Sunnyside Neighborhood Association Community Cares (SNACC) ",NA,"Mon 9:00-12:00p, Fri/Sat 4-7p, Sun 6-9p",NA,"Non-profit",NA,"3520 SE Yamhill St Portland OR",45.515523401795,-122.627788028972,0,0,0,0,0,0,0,1,0,0,0,0,"SUNNYSIDE"
+"St Stephens Overnight Shelter","1432 SW 13th Ave, Portland, OR 97201","80","Agape Village","80","Hours of Operation: 9PM - 6:30AM, Nightly (Line up begins no earlier than 8:00PM.)
+
+Phone Number: 503-760-6272","1st come 1st served check in at 7pm - intake is 6pm to 11pm except for certain instances (hospital etc)","City","Overnight Shelter","1432 SW 13th Ave Portland OR 97201",45.515623146443,-122.687632051617,0,0,0,0,0,0,0,0,0,0,1,0,"PORTLAND DOWNTOWN"
+"Operation Nightwatch Hospitality Center","1432 SW 13th Avenue, Portland, OR",NA,"Operation Nightwatch",NA,"Day Center; men only; Thursday, Friday, Saturday from 6:30pm to 10pm
+
+",NA,"Non-profit",NA,"1432 SW 13th Avenue Portland OR",45.515623146443,-122.687632051617,0,0,0,0,0,0,0,0,0,0,1,0,"PORTLAND DOWNTOWN"
+"Fora Health Detox","10230 SE Cherry Blossom Dr, Portland, OR 97216","24",NA,"24",NA,"Walk-in (Depends on availability)
+","Independent","Adding 46 recovery beds in early 2026","10230 SE Cherry Blossom Dr Portland OR 97216",45.51575750835,-122.557805423885,0,0,0,0,0,0,0,0,1,1,1,0,"HAZELWOOD"
+"New Avenues for Youth","1220 SW Columbia St, Portland, OR 97201",NA,NA,NA,NA,NA,NA,NA,"1220 SW Columbia St Portland OR 97201",45.515782025417,-122.687128131598,0,0,0,0,0,0,0,1,0,0,0,0,"PORTLAND DOWNTOWN"
+"Hillsboro Bridge Shelter","622 SE 10th Ave, Hillsboro, OR 97123","80","Greater Good NW","50","tbenavente@greatergoodnw.org ","Link: https://www.washingtoncountyor.gov/housing/homeless-services-division/documents/shelter-update-and-referral-process/download?inline","Washington County",NA,"622 SE 10th Ave Hillsboro OR 97123",45.515855828075,-122.973444388701,0,0,0,0,0,0,0,0,0,0,1,1,NA
+"Gretchen Kafoury Commons","1240 SW Columbia 
+ Portland, OR 97201","16.0",NA,NA,NA,NA,NA,NA,"1240 SW Columbia Portland OR 97201",45.515879506951,-122.6874932473,0,0,0,0,0,0,0,0,0,0,0,1,"PORTLAND DOWNTOWN"
+"Cherry Blossom Free Food Market","740 SE 106th Ave
+ Portland, OR 97216",NA,NA,NA,NA,NA,NA,NA,"740 SE 106th Ave Portland OR 97216",45.516032057589,-122.55298054896,1,0,0,0,0,0,0,0,0,0,0,0,"MILL PARK"
+"Cornerstone","1134 SW Jefferson 
+ Portland, OR 97201","4.0",NA,NA,NA,NA,NA,NA,"1134 SW Jefferson Portland OR 97201",45.516330746709,-122.685990036785,0,0,0,0,0,0,0,0,0,0,0,1,"PORTLAND DOWNTOWN"
+"Midland Library","805 SE 122nd Avenue, Portland, OR 97233",NA,NA,NA,NA,NA,NA,NA,"805 SE 122nd Avenue Portland OR 97233",45.516693599297,-122.538573649963,0,0,1,0,0,0,0,0,0,0,0,0,"MILL PARK"
+"Ritzdorf Court","1225 SE Belmont 
+ Portland, OR 97214","22.0",NA,NA,NA,NA,NA,NA,"1225 SE Belmont Portland OR 97214",45.516713757774,-122.653154434009,0,0,0,0,0,0,0,0,0,0,0,1,"BUCKMAN"
+"Hygiene Hub","824 SE MLK Jr Blvd, Portland, Or",NA,"Hygiene For All",NA,NA,NA,"City",NA,"824 SE MLK Jr Blvd Portland Or",45.516938998721,-122.661715168132,0,0,0,0,0,0,0,1,0,0,0,0,"BUCKMAN"
+"SVDP Ascension","823 SE 76th Ave
+ Portland, OR 97215",NA,NA,NA,NA,NA,NA,NA,"823 SE 76th Ave Portland OR 97215",45.517024109765,-122.585330269302,1,1,0,0,0,0,0,0,0,0,0,0,"MT. TABOR"
+"People's Depot (recycling)","800 SE Martin Luther King Jr Blvd, Portland, Or",NA,"Ground Score",NA,NA,NA,"City",NA,"800 SE Martin Luther King Jr Blvd Portland Or",45.517026380008,-122.661714901794,0,0,0,0,0,0,0,1,0,0,0,0,"BUCKMAN"
+"Jeffrey","1201 SW 11th Ave 
+ Portland, OR 97205","29.0",NA,NA,NA,NA,NA,NA,"1201 SW 11th Ave Portland OR 97205",45.517031515724,-122.685273551701,0,0,0,0,0,0,0,0,0,0,0,1,"PORTLAND DOWNTOWN"
+"School Pantry at Floyd Light","10800 SE Washington St.
+ Portland, OR 97216",NA,NA,NA,NA,NA,NA,NA,"10800 SE Washington St Portland OR 97216",45.517410503476,-122.551730807196,1,0,0,1,0,0,0,0,0,0,0,0,"MILL PARK"
+"Katherine Gray","1115 SW 11th Ave., Portland, OR","108.0",NA,NA,NA,NA,NA,NA,"1115 SW 11th Ave Portland OR",45.517438373304,-122.68503642766,0,0,0,0,0,0,0,0,0,0,0,1,"PORTLAND DOWNTOWN"
+"The Clifford Apartments","527 SE Morrison 
+ Portland, OR 97214","15.0",NA,NA,NA,NA,NA,NA,"527 SE Morrison Portland OR 97214",45.517466326951,-122.660054835798,0,0,0,0,0,0,0,0,0,0,0,1,"BUCKMAN"
+"Lift Urban Portland","1838 SW Jefferson
+ Portland, OR 97201",NA,NA,NA,NA,NA,NA,NA,"1838 SW Jefferson Portland OR 97201",45.517530280872,-122.693529474872,1,0,0,0,0,0,0,0,0,0,0,0,"GOOSE HOLLOW"
+"Outside Inn","1132 SW 13th Ave, Second Floor
+ Portland, OR 97205",NA,"Outside Inn",NA,"Incoming and outgoing mail (Outside In can serve as your mailing address)",NA,NA,NA,"1132 SW 13th Ave Portland OR 97205",45.517582039124,-122.686562856048,0,0,0,0,0,0,0,0,0,0,0,0,"PORTLAND DOWNTOWN"
+"Forest Grove Safe Park","2024 19th Ave, Forest Grove, OR 97116","60",NA,"60","503-640-3263 | email communityconnect@caowash.org","Link: https://www.washingtoncountyor.gov/housing/homeless-services-division/documents/shelter-update-and-referral-process/download?inline","City of Forest Grove",NA,"2024 19th Ave Forest Grove OR 97116",45.517958721853,-123.111292581591,0,0,0,0,0,0,0,0,0,0,0,1,NA
+"Fountain Place","929 SW Salmon St 
+ Portland, OR 97205","20.0",NA,NA,NA,NA,NA,NA,"929 SW Salmon St Portland OR 97205",45.518105866163,-122.682630821449,0,0,0,0,0,0,0,0,0,0,0,1,"PORTLAND DOWNTOWN"
+"SE Grand Recovery","614 SE Grand Ave, Portland, OR","200","TPI","200","Emergency Overnight Congregate Shelter, specializing in services for adult men and women participants. As this is a recovery-oriented site, the expectation is that participants will arrive to the shelter sober. The site will offer with 140 recovery sleeping units and 60 recovery flex beds.","Participants will be guaranteed their bed from the previous night for the following evening. New participants will be registered and allocated remaining available beds.","City","Overnight Shelter","614 SE Grand Ave Portland OR",45.518301332145,-122.66042003532,0,0,0,0,0,0,0,0,0,0,1,0,"BUCKMAN"
+"Hillsboro Safe Rest Pods","445 SW 17th Ave, Hillsboro, OR 97123","40",NA,"30","Community Connect at 503-640-3263 or email CommunityConnect@CAOWash.org to request shelter or housing resources.","Link: https://www.washingtoncountyor.gov/housing/homeless-services-division/documents/shelter-update-and-referral-process/download?inline","Washington County",NA,"445 SW 17th Ave Hillsboro OR 97123",45.51834336739,-123.007966514215,0,0,0,0,0,0,0,0,0,0,0,1,NA
+"First Baptist Church CMS","909 SW 11th Ave.
+ Portland, OR 97205",NA,NA,NA,NA,NA,NA,NA,"909 SW 11th Ave Portland OR 97205",45.518879976831,-122.684481880946,0,1,0,0,0,0,0,0,0,0,0,0,"PORTLAND DOWNTOWN"
+"City Team Grande","526 SE Grand Ave, Portland, OR","80","City Team","80","7PM - 7AM, Nightly 
+
+Phone Number: (503) 231-9334","1st come 1st serve","City","Overnight Shelter","526 SE Grand Ave Portland OR",45.51894581668,-122.660415760549,0,0,0,0,0,0,0,0,0,0,1,0,"BUCKMAN"
+"City Team Ministries","526 SE Grand Ave
+ Portland, OR 97214",NA,NA,NA,NA,NA,NA,NA,"526 SE Grand Ave Portland OR 97214",45.51894581668,-122.660415760549,0,1,0,0,0,0,0,0,0,0,0,0,"BUCKMAN"
+"Central Library","801 SW 10th Avenue, Portland, OR 97205",NA,NA,NA,NA,NA,NA,NA,"801 SW 10th Avenue Portland OR 97205",45.51905574534,-122.682257072386,0,0,1,0,0,0,0,0,0,0,0,0,"PORTLAND DOWNTOWN"
+"Beacon PDX","4312 SE Stark St
+ Portland , OR 97215",NA,NA,NA,NA,NA,NA,NA,"4312 SE Stark St Portland OR 97215",45.519089985415,-122.617295394939,1,0,0,0,0,0,0,0,0,0,0,0,"SUNNYSIDE"
+"PROJECT HOMELESS CONNECT","363 SE 6th Avenue
+Hillsboro, OR 97123",NA,"PROJECT HOMELESS CONNECT",NA,NA,NA,NA,NA,"363 SE 6th Avenue Hillsboro OR 97123",45.519108928516,-122.981148447367,0,0,0,0,0,0,0,0,0,0,0,0,NA
+"Project Homeless Connect (PHC)","363 SE 6th Ave, Hillsboro, OR 97123",NA,"Project Homeless",NA,"971-713-3930; offers outreach services and drop-in daytime services for homeless persons every day of the week, Sunday - Saturday from 7am - 4pm. The Center is located at 363 SE 6 Avenue, Hillsboro (near the 8th Street Max Stop).","Link: https://www.washingtoncountyor.gov/housing/homeless-services-division/documents/shelter-update-and-referral-process/download?inline","Washington County",NA,"363 SE 6th Ave Hillsboro OR 97123",45.519108928516,-122.981148447367,0,0,0,0,0,0,0,0,0,0,1,0,NA
+"Hazel Heights","12621 SE Stark Ave, Portland, OR","153.0",NA,NA,NA,NA,NA,NA,"12621 SE Stark Ave Portland OR",45.519211942106,-122.533305288541,0,0,0,0,0,0,0,0,0,0,0,1,"HAZELWOOD"
+"Hewitt Place","846 SW 29th Way 
+ Troutdale OR 97060","4.0",NA,NA,NA,NA,NA,NA,"846 SW 29th Way Troutdale OR 97060",45.519292701743,-122.396843210979,0,0,0,0,0,0,0,0,0,0,0,1,NA
+"Aurora, The","16025 SE Stark St 
+ Porltand, OR 97233","16.0",NA,NA,NA,NA,NA,NA,"16025 SE Stark St Portland OR 97233",45.519310387559,-122.498782241018,0,0,0,0,0,0,0,0,0,0,0,1,"GLENFAIR"
+"East County Homeless Resource Center (Cook Plaza)","19415 SE Stark, Portland, Or","0",NA,"0","Planned construction (42 shelter, with +48 when weather emergency); New day use center providing access to hygiene services, case management, and housing navigation;
+New 24/7 village-style shelter for up to 42 people;
+Retained capacity to shelter up to 90 individuals during emergency severe weather; and","N/A","County","Congregate","19415 SE Stark Portland Or",45.519439468868,-122.462424646347,0,0,0,0,0,0,0,1,0,0,1,0,NA
+"St Francis Park Apartments","1177 SE Stark St, 
+ Portland, OR 97214","9.0",NA,NA,NA,NA,NA,NA,"1177 SE Stark St Portland OR 97214",45.519472912661,-122.653971501931,0,0,0,0,0,0,0,0,0,0,0,1,"BUCKMAN"
+"Hotel Alder","415 SW Alder St, Portland, OR","99.0",NA,NA,NA,NA,NA,NA,"415 SW Alder St Portland OR",45.519488670639,-122.676425447071,0,0,0,0,0,0,0,0,0,0,0,1,"PORTLAND DOWNTOWN"
+"Open Door HousingWorks","34420 SW Tualatin Valley
+Hillsboro, OR  97123",NA,"Open Door HousingWorks",NA,"Provides a space to stay out of the elements and socialize with other guests; use of telephones; access to showers and personal hygiene items; hot meals; food boxes; and mailbox use, in addition to case management services.",NA,NA,NA,"34420 SW Tualatin Valley Hillsboro OR 97123",45.519649686999,-123.031575820889,0,0,0,0,0,0,0,0,0,0,0,0,NA
+"Open Door Counseling Center","34420 SW Tualatin Valley Highway, Hillsboro, OR",NA,NA,NA,NA,NA,"Washington County",NA,"34420 SW Tualatin Valley Highway Hillsboro OR",45.519649686999,-123.031575820889,0,0,0,0,0,0,0,0,0,0,0,0,NA
+"Rockwood Library","17917 SE Stark Street, Portland, OR 97233",NA,NA,NA,NA,NA,NA,NA,"17917 SE Stark Street Portland OR 97233",45.519677053913,-122.479011007808,0,0,1,0,0,0,0,0,0,0,0,0,NA
+"Chestnut Tree","9699 SE Stark St, Portland, Or","56","Our Just Future","56","Population served: Women","Referrals from congregate shelters only. No outside referrals accepted at this time. For a referral to a congregate shelter, call 211, go to 211info.org or call Our Just Future at 503-548-0200","County","Motel","9699 SE Stark St Portland Or",45.519678101651,-122.564080368059,0,0,0,0,0,0,0,0,0,0,1,0,"HAZELWOOD"
+"Salvation Army Gresham Community Center","473 SE 194th Ave., Portland, Oregon",NA,"Salvation Army",NA,"Day Center",NA,"Non-profit",NA,"473 SE 194th Ave Portland Oregon",45.519717580415,-122.463844037831,0,0,0,0,1,1,0,1,0,0,0,0,NA
+"Social Justice Action Center","400 SE 12th Ave, Portland, OR",NA,"Right 2 Survive",NA,"Tue/Thu 1-5p, Sat 2-6p",NA,"Non-profit",NA,"400 SE 12th Ave Portland OR",45.519890834354,-122.653461211665,0,0,0,0,0,0,0,1,0,0,0,0,"BUCKMAN"
+"Stark Street Motel Shelter(Former motel 6)","18323 SE Stark S, Portland, Or","43","Do Good Multnomah","43",NA,"Link: https://www.dogoodmultnomah.org/shelter 
+Can be referred by a County Case manager.","County","Motel","18323 SE Stark S Portland Or",45.519904664494,-122.474239944701,0,0,0,0,0,0,0,0,0,0,1,0,NA
+"Oak St Village","333 SE 82nd, Portland, Or","40","Straightway Services","29","Pods are 29; max people is 40","N/A","County","Alternative","333 SE 82nd Portland Or",45.520120498501,-122.579624356041,0,0,0,0,0,0,0,0,0,0,1,0,"MONTAVILLA"
+"VA Homeless Programs, Community Resource and Referral Centers (CRRCs)","308 SW 1st Ave., Suite 155, Portland, OR",NA,"VA",NA,"CRRCs provide Veterans who are homeless and at risk of homelessness with one-stop access to community-based, multiagency services to promote permanent housing, health and mental health care, career development and access to VA and non-VA benefits.",NA,"Federal ",NA,"308 SW 1st Ave  Portland OR",45.520125527643,-122.671997790538,0,0,0,0,0,1,0,0,0,0,0,0,"OLD TOWN"
+"Rahab's Sisters","232 SE 80th Ave, Portland, OR",NA,"Rahab's Sisters",NA,"Rahab’s Sisters is a community for women, trans, and nonbinary folks experiencing poverty, houselessness, and isolation. Our weekly gatherings are centered around nourishing meals, authentic relationships, fun,","community@rahabs-sisters.org
+971.208.3176","Non-profit",NA,"232 SE 80th Ave Portland OR",45.520572869815,-122.581739780764,0,0,0,0,0,0,0,0,1,0,0,0,"MONTAVILLA"
+"Station 162","304 SE 162nd 
+ Avenue, Portland, OR 
+ 97233","17.0",NA,NA,NA,NA,NA,NA,"304 SE 162nd Avenue Portland OR 97233",45.520622029677,-122.495520758673,0,0,0,0,0,0,0,0,0,0,0,1,NA
+"PDX Saints Love Day Center","247 SE 82nd Ave, Portland, OR 97215",NA,NA,NA,NA,NA,NA,NA,"247 SE 82nd Ave Portland OR 97215",45.520810915865,-122.579612872833,0,0,0,0,0,0,0,1,0,0,0,0,"MONTAVILLA"
+"Washington County Family Shelter Network","210 SE 12th Ave, Hillsboro, OR 97123","50","Community Action","30",NA,"Link: https://www.washingtoncountyor.gov/housing/homeless-services-division/documents/shelter-update-and-referral-process/download?inline","Washington County","Estimated","210 SE 12th Ave Hillsboro OR 97123",45.520853705481,-122.969656019923,0,0,0,0,0,0,0,0,0,0,1,0,NA
+"Community Action Center","1001 SW Baseline St, Hillsboro, OR 97123","9","Community Action","9","(971) 217-8949","Link: https://www.washingtoncountyor.gov/housing/homeless-services-division/documents/shelter-update-and-referral-process/download?inline","Washington County",NA,"1001 SW Baseline St Hillsboro OR 97123",45.520996742659,-123.000633103308,0,0,0,0,0,0,0,1,0,0,0,1,NA
+"Henry","309 SW 4th Ave., Portland, OR","173.0",NA,NA,NA,NA,NA,NA,"309 SW 4th Ave Portland OR",45.521081986614,-122.675533947849,0,0,0,0,0,0,0,0,0,0,0,1,"PORTLAND DOWNTOWN"
+"Wy East Affordable Housing","12370 SE Ash St, Portland, OR 97233","175.0",NA,NA,NA,NA,NA,NA,"12370 SE Ash St Portland OR 97233",45.521139654108,-122.535796473984,0,0,0,0,0,0,0,0,0,0,0,1,"HAZELWOOD"
+"Safe Place for Youth","454 SE Washington St, Hillsboro, OR 97123","12",NA,"12","503-542-2717; serves youth aged 12 to 20 years experiencing homelessness or at risk of becoming homeless because of instability in their own homes. Safe Place provides emergency shelter, basic needs, and case management services for youth who have run away or are homeless. Please reach out for availability and to learn more about this shelter.","Link: https://www.washingtoncountyor.gov/housing/homeless-services-division/documents/shelter-update-and-referral-process/download?inline","Washington County",NA,"454 SE Washington St Hillsboro OR 97123",45.521156166457,-122.983232020858,0,0,0,0,0,0,0,0,0,0,0,1,NA
+"Centro Cultural, Casa Amparo","1110 N Adair St, Cornelius, OR 97113","55",NA,"20","503-640-3263 | email communityconnect@caowash.org","https://www.washingtoncountyor.gov/housing/homeless-services-division/documents/shelter-update-and-referral-process/download?inline","Washington County",NA,"1110 N Adair St Cornelius OR 97113",45.521268903055,-123.057872198083,0,0,0,0,0,0,0,0,0,0,0,1,NA
+"Westshore","222 SW Pine St 
+ Portland, OR 97204","6.0",NA,NA,NA,NA,NA,NA,"222 SW Pine St Portland OR 97204",45.521271710992,-122.673339817055,0,0,0,0,0,0,0,0,0,0,0,1,"PORTLAND DOWNTOWN"
+"Mayfield Court","17675 SE Pine 
+ Portland, OR 97233","6.0",NA,NA,NA,NA,NA,NA,"17675 SE Pine Portland OR 97233",45.521300963835,-122.481110758372,0,0,0,0,0,0,0,0,0,0,0,1,NA
+"East Multnomah County Drop-In Schedule","70 SE 165th Ave, Portland, OR 97233",NA,"NEW AVENUES FOR YOUTH",NA,"Community Meals * Homeless Youth
+ General Clothing Provision * Homeless Youth
+ Homeless Drop In Centers * At Risk Youth
+ Laundry Facilities * Homeless Youth
+ Legal Counseling * Homeless Youth
+ Personal/Grooming Supplies * Homeless Youth
+ Public Internet Access Sites * Homeless Youth
+ Public Showers/Baths * Homeless Youth
+ Temporary Mailing Address * Homeless Youth",NA,NA,NA,"70 SE 165th Ave Portland OR 97233",45.521581318861,-122.493206620293,0,0,0,0,0,0,0,0,0,0,0,0,NA
+"Behavioral Health Resource Center","Downtown Portland at 333 SW Park Ave, between SW Harvey Milk and Oak Streets",NA,"County",NA,"You can have mail delivered to our address. No entry ticket is required to check mail.",NA,NA,NA,"Downtown Portland at 333 SW Park Ave between SW Harvey Milk and Oak Streets",45.521937656845,-122.679416699199,0,0,0,0,0,0,0,1,0,1,0,0,"PORTLAND DOWNTOWN"
+"BHRC","333 SW Park Ave, Portland, OR 97205","33",NA,"33",NA,"""How to Access the Day Center
+
+People gathering around the Behavioral Health Resource Center's street outreach van in Portland Oregon.
+You must have a ticket to enter the day center.
+
+Go to our outreach van at NW Broadway and Glisan St
+(From 6am-1pm or until tickets run out)
+Choose a 3-hour time block
+Head to the day center (333 SW Park Avenue)""","County",NA,"333 SW Park Ave Portland OR 97205",45.521984549948,-122.679629094284,0,0,0,0,0,0,0,0,0,0,0,1,"PORTLAND DOWNTOWN"
+"Downtown","820 SW Oak St., Portland, OR 97205.",NA,"NEW AVENUES FOR YOUTH",NA,"Community Meals * Homeless Youth
+ General Clothing Provision * Homeless Youth
+ Homeless Drop In Centers * At Risk Youth
+ Laundry Facilities * Homeless Youth
+ Legal Counseling * Homeless Youth
+ Personal/Grooming Supplies * Homeless Youth
+ Public Internet Access Sites * Homeless Youth
+ Public Showers/Baths * Homeless Youth
+ Temporary Mailing Address * Homeless Youth",NA,NA,NA,"820 SW Oak St Portland OR 97205",45.522206712292,-122.679826655742,0,0,0,0,0,0,0,0,0,0,0,0,"PORTLAND DOWNTOWN"
+"East Burnside","10506 E Burnside St, 
+ Portland, OR 97216","16.0",NA,NA,NA,NA,NA,NA,"10506 E Burnside St Portland OR 97216",45.522232025639,-122.55492054045,0,0,0,0,0,0,0,0,0,0,0,1,"HAZELWOOD"
+"Menlo Park Safe Rest Village","12202 E Burnside St, Portland, OR 97233","75","Cultivate Initiatives","75","Will expand to approx 75 units in summer 2025","Referrals are made through the Street Services Coordination Center(SSCC). Contact SSCC staff by calling 311 or visiting https://www.portland.gov/sscc/homelessoutreach.","City","Alternative - Pods","12202 E Burnside St Portland OR 97233",45.522352200426,-122.537654927514,0,0,0,0,0,0,0,0,0,0,1,0,"HAZELWOOD"
+"West Gresham","17257 E Burnside 
+ Portland, OR 97233","26.0",NA,NA,NA,NA,NA,NA,"17257 E Burnside Portland OR 97233",45.522383025625,-122.485605889226,0,0,0,0,0,0,0,0,0,0,0,1,NA
+"Joyce, The","322 SW 11th Ave, Portland, OR 97205","66.0",NA,NA,NA,NA,NA,NA,"322 SW 11th Ave Portland OR 97205",45.522479249873,-122.681890028846,0,0,0,0,0,0,0,0,0,0,0,1,"PORTLAND DOWNTOWN"
+"Gresham Women's Shelter","16141 E Burnside St, Portland, Or","70","Our Just Future","70","Open 24/7; meals, services and housing placement offered","Referals through calling 211 , the Gateway Center or Call to Safety(No walk ins)","County","Congregate","16141 E Burnside St Portland Or",45.52257740196,-122.496930175692,0,0,0,0,0,0,1,0,0,0,1,0,NA
+"JANUS YOUTH PROGRAMS ACCESS CENTER","1635 SW Alder Street
+ Portland, OR 97205",NA,"JANUS YOUTH",NA,"Youth must be working with a case manager on a plan in order to access a bed on a continuing basis.",NA,NA,NA,"1635 SW Alder Street Portland OR 97205",45.522617509366,-122.688533525303,0,0,0,0,0,0,0,0,0,0,0,0,"GOOSE HOLLOW"
+"Porch light / Street light","1635 SW Alder St, Portland, OR","60","Janus Youth Programs","60","30 for Porch Light / 30 for Street Light. Youth can self-refer to day shelter but need CM referral for short-term overnight shelter","Call 503-432-3986 between 9 a.m. and 5 p.m. Link
+janusyouth.org/programs/homeless-youth. ","County","Motel","1635 SW Alder St Portland OR",45.522617509366,-122.688533525303,0,0,0,0,0,0,0,0,0,0,1,0,"GOOSE HOLLOW"
+"Morrison","1959 SW Morrison 
+ Portland, OR 97205","30.0",NA,NA,NA,NA,NA,NA,"1959 SW Morrison Portland OR 97205",45.522624550165,-122.69136887169,0,0,0,0,0,0,0,0,0,0,0,1,"GOOSE HOLLOW"
+"Blackburn Recovery and Treatment","12121 E Burnside St., Portland, OR 97216","100",NA,"100",NA,NA,"Independent (County Health regulates)",NA,"12121 E Burnside St Portland OR 97216",45.522722492704,-122.538319259201,0,0,0,0,0,0,0,0,0,0,0,1,"HAZELWOOD"
+"Ankeny Square","204 SW 8th Ave, Portland, OR","106.0",NA,NA,NA,NA,NA,NA,"204 SW 8th Ave Portland OR",45.522743196004,-122.678092188518,0,0,0,0,0,0,0,0,0,0,0,1,"PORTLAND DOWNTOWN"
+"SAFES","30 SW 2nd Ave, Portland, OR 97204","100","Salvation Army","100","The Salvation Army Female Emergency Shelter (SAFES) ; Female and female-identifying only","1st come 1st served check in at 7pm - intake is 6pm to 11pm except for certain instances (hospital etc)","City","Emergency overnight","30 SW 2nd Ave Portland OR 97204",45.522744620928,-122.672108599298,0,0,0,0,0,0,0,0,0,0,1,0,"OLD TOWN"
+"Lolo Pass Treatment Center","1616 E Burnside St, Portland, OR","74",NA,"74",NA,NA,"Independent (County Health regulates)",NA,"1616 E Burnside St Portland OR",45.522763228753,-122.649242515978,0,0,0,0,0,0,0,0,0,0,0,1,"BUCKMAN"
+"Rockwood Bridge","121 NE 181st Ave, Portland, Or","70","Our Just Future","41","The Rockwood Bridge Shelter functions as transitional housing for people who have already been approved for permanent housing but are waiting for their unit to become available. ","Not currently accepting referrals","County","Motel","121 NE 181st Ave Portland Or",45.523022732475,-122.477650960198,0,0,0,0,0,0,0,0,0,0,1,0,NA
+"Richard L. Harris","8 NW 8th Ave., Portland, OR","180.0",NA,NA,NA,NA,NA,NA,"8 NW 8th Ave Portland OR",45.523213420773,-122.678257228191,0,0,0,0,0,0,0,0,0,0,0,1,"PEARL DISTRICT"
+"St Andre Bessette Catholic Church","601 W Burnside St
+ Portland, OR 97209",NA,NA,NA,NA,NA,NA,NA,"601 W Burnside St Portland OR 97209",45.523268238419,-122.676756532247,0,1,0,0,0,0,0,0,0,0,0,0,"OLD TOWN"
+"Transition Projects Jean's Place Shelter","18 NE 11th Ave., Portland, Or","45","TPI","45","abstinence only with UA and breathalyzer, case management required - engagement focused women only ","Link: https://www.tprojects.org/shelter-access-pre-screening-form  ","County","Congregate","18 NE 11th Ave Portland Or",45.523316811548,-122.654376599311,0,0,0,0,0,0,0,0,0,0,1,0,"KERNS"
+"Coda Methodone Clinic - Portland Recovery Center","1027 E Burnside St, Portland, OR 97214",NA,NA,NA,NA,NA,"Independent (County Health regulates)",NA,"1027 E Burnside St Portland OR 97214",45.523333659174,-122.655079505711,0,0,0,0,0,0,0,0,1,1,0,0,"KERNS"
+"Shoreline","123 W Burnside, Portland, OR","62.0",NA,NA,NA,NA,NA,NA,"123 W Burnside Portland OR",45.523337682487,-122.672068030886,0,0,0,0,0,0,0,0,0,0,0,1,"OLD TOWN"
+"LifeChange for Men","3 NW 3rd Ave, Portland, OR 97209","40","United Gospel Mission","40","Estimated Size","https://ugmportland.org/help-for-men","Independent",NA,"3 NW 3rd Ave Portland OR 97209",45.523339652234,-122.673725971334,0,0,0,0,0,0,0,0,0,0,0,1,"OLD TOWN"
+"Cornelius Safe Rest Pods","397 N 4th Ave, Cornelius, OR 97113","50",NA,"30","503-640-3263 | email communityconnect@caowash.org","Link: https://www.washingtoncountyor.gov/housing/homeless-services-division/documents/shelter-update-and-referral-process/download?inline","Washington County",NA,"397 N 4th Ave Cornelius OR 97113",45.523342292534,-123.067186671806,0,0,0,0,0,0,0,0,0,0,0,1,NA
+"Portland Rescue Mission - Burnside","111 W Burnside St, Portland, OR","140","Portland Rescue Mission","140","24/7 shelter offered(three to six-month max) ","Link: https://portlandrescuemission.org/i-need-help/","Independent",NA,"111 W Burnside St Portland OR",45.523398283647,-122.671695287652,0,0,0,0,0,0,0,0,0,0,0,1,"OLD TOWN"
+"Portland Resue Mission","111 W Burnside St, Portland, OR 97209",NA,"Portland Resue Mission",NA,"Portland Resue Mission ID card required",NA,NA,NA,"111 W Burnside St Portland OR 97209",45.523398283647,-122.671695287652,0,0,0,0,0,0,0,0,0,0,0,0,"OLD TOWN"
+"Portland Rescue Mission","111 W Burnside
+ Portland, OR 97209",NA,NA,NA,NA,NA,NA,NA,"111 W Burnside Portland OR 97209",45.523398283647,-122.671695287652,0,0,0,0,0,0,0,0,0,0,0,0,"OLD TOWN"
+"Central City Concern - Downtown Recovery Center","33 NW Broadway, Portland, OR",NA,NA,NA,NA,NA,"Independent (County Health regulates)",NA,"33 NW Broadway Portland OR",45.523429422417,-122.677796642612,0,0,0,0,0,0,0,0,1,1,0,0,"PEARL DISTRICT"
+"Rockwood Building","124 NE 181st Avenue 
+ Gresham OR 97230","15.0",NA,NA,NA,NA,NA,NA,"124 NE 181st Avenue Gresham OR 97230",45.523430637793,-122.476650580054,0,0,0,0,0,0,0,0,0,0,0,1,NA
+"Victorian Inn","2255 W Burnside 
+ Portland, OR 97210","15.0",NA,NA,NA,NA,NA,NA,"2255 W Burnside Portland OR 97210",45.523615794034,-122.697591680427,0,0,0,0,0,0,0,0,0,0,0,1,"NORTHWEST DISTRICT"
+"Ground Score Association","624 NW Couch St, Portland, OR",NA,"Ground Score",NA,NA,NA,"County",NA,"624 NW Couch St Portland OR",45.52361793142,-122.677140255774,0,0,0,0,0,0,0,0,0,0,1,0,"OLD TOWN"
+"Eastgate Station","100 NE 120th Ave 
+ Portland, OR 97220","18.0",NA,NA,NA,NA,NA,NA,"100 NE 120th Ave Portland OR 97220",45.523652800137,-122.538693092083,0,0,0,0,0,0,0,0,0,0,0,1,"HAZELWOOD"
+"Coordinated Care Pathway Center","1500 NE Sandy Blvd, Portland, OR 97232","0",NA,"0",NA,NA,"County",NA,"1500 NE Sandy Blvd Portland OR 97232",45.523835777083,-122.650102583063,0,0,0,0,0,0,0,0,1,0,0,0,"KERNS"
+"Estate Hotel","225 NW Couch St.","33","Central City Concern","33","Portion allocated to BHU Programs","In person (523 NW Everett St, Portland OR 97209) or email: goldenwestapply@ccconcern.org  ",NA,NA,"225 NW Couch St",45.524061837012,-122.673107135423,0,0,0,0,0,0,0,0,0,0,0,1,"OLD TOWN"
+"Butte","610 NW Davis St., Portland, OR","38.0",NA,NA,NA,NA,NA,NA,"610 NW Davis St Portland OR",45.524337936903,-122.676788970212,0,0,0,0,0,0,0,0,0,0,0,1,"OLD TOWN"
+"Musolf Manor","216 NW 3rd Ave 
+ Portland, OR 97209","77.0",NA,NA,NA,NA,NA,NA,"216 NW 3rd Ave Portland OR 97209",45.524779369833,-122.672951818757,0,0,0,0,0,0,0,0,0,0,0,1,"OLD TOWN"
+"Williams Plaza","2041 NW Everett St
+ Portland, OR 97209","101.0",NA,NA,NA,NA,NA,NA,"2041 NW Everett St Portland OR 97209",45.525117537717,-122.693374409663,0,0,0,0,0,0,0,0,0,0,0,1,"NORTHWEST DISTRICT"
+"Sally McCracken","532 NW Everett St., Portland, OR","95.0",NA,NA,NA,NA,NA,NA,"532 NW Everett St Portland OR",45.525123405049,-122.676045160124,0,0,0,0,0,0,0,0,0,0,0,1,"OLD TOWN"
+"Central City Concern - Imani","709 NW Everett, Portland, Oregon",NA,NA,NA,NA,NA,"Independent (County Health regulates)",NA,"709 NW Everett Portland Oregon",45.525272393378,-122.677974422778,0,0,0,0,0,0,0,0,0,1,0,0,"PEARL DISTRICT"
+"Golden West Building","707 NW Everett St, Portland, OR 97209","33","Central City Concern","33","Portion allocated to BHU Programs","In person (523 NW Everett St, Portland OR 97209) or email: goldenwestapply@ccconcern.org  ",NA,NA,"707 NW Everett St Portland OR 97209",45.525277087244,-122.677860428895,0,0,0,0,0,0,0,0,0,0,0,1,"PEARL DISTRICT"
+"Golden West","707 NW Everett St., Portland, OR","73.0",NA,NA,NA,NA,NA,NA,"707 NW Everett St Portland OR",45.525277087244,-122.677860428895,0,0,0,0,0,0,0,0,0,0,0,1,"PEARL DISTRICT"
+"Northwest Towers","335 NW 19th Ave 
+ Portland, OR 97209","174.0",NA,NA,NA,NA,NA,NA,"335 NW 19th Ave Portland OR 97209",45.525300179387,-122.690902670236,0,0,0,0,0,0,0,0,0,0,0,1,"NORTHWEST DISTRICT"
+"Bitmore","310 NW 6th Ave., Portland, OR","76.0",NA,NA,NA,NA,NA,NA,"310 NW 6th Ave Portland OR",45.525431900996,-122.676211959997,0,0,0,0,0,0,0,0,0,0,0,1,"OLD TOWN"
+"U.Me.Us Food Pantry","2830 NE Flanders St
+ Portland, OR 97232",NA,NA,NA,NA,NA,NA,NA,"2830 NE Flanders St Portland OR 97232",45.525450215454,-122.636354250198,1,0,0,0,0,0,0,0,0,0,0,0,"KERNS"
+"School Pantry at Menlo Park (SUN/IRCO)","12900 NE Glisan Street
+ Portland, OR 97230",NA,NA,NA,NA,NA,NA,NA,"12900 NE Glisan Street Portland OR 97230",45.525493298436,-122.530217982144,1,0,0,1,0,0,0,0,0,0,0,0,"HAZELWOOD"
+"Union Gospel Mission","310 NW 3rd Ave, Portland, OR","40","Union Gospel Mission","40","estimated size","Men Form: https://ugmportland.org/help-for-men. Women Form: https://ugmportland.org/help-for-women ","Independent",NA,"310 NW 3rd Ave Portland OR",45.525522677007,-122.673288100713,0,1,0,0,0,0,0,0,0,0,0,1,"OLD TOWN"
+"Starlight","355 NW 6th Ave., Portland, OR","100.0",NA,NA,NA,NA,NA,NA,"355 NW 6th Ave Portland OR",45.525715837966,-122.676683106775,0,0,0,0,0,0,0,0,0,0,0,1,"OLD TOWN"
+"Central City Concern - Letty Owings","2545 Ne Flanders St, Portland, OR",NA,NA,NA,NA,NA,"Independent (County Health regulates)",NA,"2545 Ne Flanders St Portland OR",45.526080199297,-122.639491428919,0,0,0,0,0,0,0,0,0,1,0,0,"KERNS"
+"Highland Christian Center","7600 NE Glisan St
+ Portland, OR 97213",NA,NA,NA,NA,NA,NA,NA,"7600 NE Glisan St Portland OR 97213",45.526181704144,-122.584316461619,0,1,0,0,0,0,0,0,0,0,0,0,"MONTAVILLA"
+"SVDP All Saints","3847 NE Glisan
+ Portland, OR 97213",NA,NA,NA,NA,NA,NA,NA,"3847 NE Glisan Portland OR 97213",45.526197294484,-122.624051292717,1,1,0,0,0,0,0,0,0,0,0,0,"LAURELHURST"
+"Rose Haven","1740 NW Glisan St, Portland, OR 97209",NA,"Rose Havan",NA,"They dont require identification to access their services. Resources are available if you’d like us to help you secure a new ID.",NA,NA,NA,"1740 NW Glisan St Portland OR 97209",45.526244568418,-122.689195360378,0,0,0,0,0,0,0,0,0,0,0,0,"NORTHWEST DISTRICT"
+"Rose Haven Day Shelter and Community Center","1740 NW Glisan St, Portland, OR",NA,"Rose Haven",NA,"Day Center, women only: 	
+GUEST SERVICE HOURS
+Mondays: 9am – Noon
+Tuesdays: 9am – Noon; 1 – 4pm
+Wednesdays: 9am – Noon; 1 – 4pm
+Thursdays: 9am – Noon; 1 – 4pm
+Fridays: 9am – Noon",NA,"Non-profit",NA,"1740 NW Glisan St Portland OR",45.526244568418,-122.689195360378,0,0,0,0,0,0,0,1,0,0,1,0,"NORTHWEST DISTRICT"
+"Blanchet House","310 NW Glisan St, Portland, OR","20","Blanchet House","20","estimated size; apartments are outside of City","Link: https://blanchethouse.org/residential-program-transitional-shelter-housing. Phone interview with a Case Manager. At this time an assessment for appropriate fit in the program will be determined.
+Drug testing.
+Background check for sexual and/or violent offenses.
+3-7 day work trial","Independent",NA,"310 NW Glisan St Portland OR",45.526464006643,-122.673851196968,0,0,0,0,0,0,0,0,0,0,0,1,"OLD TOWN"
+"Montavilla Community Center","8219 NE Glisan Street, Portland, OR 97220",NA,NA,NA,NA,NA,NA,NA,"8219 NE Glisan Street Portland OR 97220",45.526846347156,-122.578565805489,0,0,0,0,0,0,0,1,0,0,0,0,"MONTAVILLA"
+"Day Storage Building","506 NW 5th Ave, Portland, Or",NA,"City of Portland",NA,NA,NA,"City",NA,"506 NW 5th Ave Portland Or",45.526876102913,-122.675250388065,0,0,0,0,0,0,0,1,0,0,1,0,"OLD TOWN"
+"Medford Hotel","506 NW 5th Ave, Portland, OR","47.0",NA,NA,NA,NA,NA,NA,"506 NW 5th Ave Portland OR",45.526876102913,-122.675250388065,0,0,0,0,0,0,0,0,0,0,0,1,"OLD TOWN"
+"Center Village","5846 NE Hoyt St, 
+ Portland, OR 97213","15.0",NA,NA,NA,NA,NA,NA,"5846 NE Hoyt St Portland OR 97213",45.527170095855,-122.603448141722,0,0,0,0,0,0,0,0,0,0,0,1,"NORTH TABOR"
+"William Temple House","2023 NW Hoyt St
+ Portland, OR 97209",NA,NA,NA,NA,NA,NA,NA,"2023 NW Hoyt St Portland OR 97209",45.527268124524,-122.692800668391,1,0,0,0,0,0,0,0,0,0,0,0,"NORTHWEST DISTRICT"
+"Emmons Place","610 NW 18th Ave, 
+ Portland, OR 97209","48.0",NA,NA,NA,NA,NA,NA,"610 NW 18th Ave Portland OR 97209",45.527335054021,-122.689110870794,0,0,0,0,0,0,0,0,0,0,0,1,"NORTHWEST DISTRICT"
+"Do Good Downtown Shelter","550 NW 6th Ave, Portland, OR","90","Do Good Multnomah","90",NA,"https://www.dogoodmultnomah.org/refer","County","Congregate","550 NW 6th Ave Portland OR",45.527532908845,-122.676094361896,0,0,0,0,0,0,0,0,0,0,1,0,"OLD TOWN"
+"Doreen's Place","610 NW Broadway, Portland, Or","67","TPI","67","abstinence only with UA and breathalyzer, case management required - engagement focused men only","Link: https://www.tprojects.org/shelter-access-pre-screening-form","County","Congregate","610 NW Broadway Portland Or",45.52759916779,-122.677258021514,0,0,0,0,0,0,0,0,0,0,1,0,"OLD TOWN"
+"Beacon Village PDX","621 NE 76th Avenue Portland, OR 97213","10","Beacon Village","10",NA,"Link: https://beaconvillagepdx.org/referrals","Independent",NA,"621 NE 76th Avenue Portland OR 97213",45.527624439228,-122.584941332501,1,0,0,0,0,0,0,0,0,0,0,1,"MONTAVILLA"
+"TPI Resource Center","650 NW Irving St, Portland, OR 97209",NA,NA,NA,NA,NA,NA,NA,"650 NW Irving St Portland OR 97209",45.527780719813,-122.677264727036,0,0,0,0,0,0,0,1,0,0,0,0,"OLD TOWN"
+"Bud Clark Commons","NW Irving Street, Portland, OR 97209,",NA,"Transition Projects’",NA,"IMPORTANT: Transition Projects ID CARD is required for all mail to be picked up.",NA,NA,NA,"NW Irving Street Portland OR 97209",45.527797150825,-122.69092253427,0,0,0,0,0,0,0,0,0,0,0,0,"NORTHWEST DISTRICT"
+"SVDP St Pius X (Cedar Mill)","1170 NW 123rd Avenue
+ Portland, OR 97229",NA,NA,NA,NA,NA,NA,NA,"1170 NW 123rd Avenue Portland OR 97229",45.528376715038,-122.804966039399,1,1,0,0,0,0,0,0,0,0,0,0,NA
+"Medallion Apartments","1969 NW Johnson St
+ Portland, OR 97209","92.0",NA,NA,NA,NA,NA,NA,"1969 NW Johnson St Portland OR 97209",45.528710105237,-122.69196624993,0,0,0,0,0,0,0,0,0,0,0,1,"NORTHWEST DISTRICT"
+"Gallagher Plaza","2140 NW Kearney 
+ Portland, OR 97210","85.0",NA,NA,NA,NA,NA,NA,"2140 NW Kearney Portland OR 97210",45.528918646988,-122.695545657862,0,0,0,0,0,0,0,0,0,0,0,1,"NORTHWEST DISTRICT"
+"Cloverleaf Shelter","801 NE 34th Ave, Hillsboro, OR 97124","50",NA,"50","Seasonal Winter Shelter","Link: https://www.washingtoncountyor.gov/housing/homeless-services-division/documents/shelter-update-and-referral-process/download?inline","Washington County",NA,"801 NE 34th Ave Hillsboro OR 97124",45.529437361066,-122.94727583553,0,0,0,0,0,0,0,0,0,0,1,1,NA
+"Barbies Village","909 Northeast 33rd Avenue, Portland, OR","20","Blanchet House","10","Estimated size/Targeted towards Native Americans","Email: info@fgcpdx.org","Independent","Tiny Home","909 Northeast 33rd Avenue Portland OR",45.529549784592,-122.630743841709,0,0,0,0,0,0,0,0,0,0,1,0,"KERNS"
+"Troutdale Library","2451 SW Cherry Park Road, Troutdale, OR 97060",NA,NA,NA,NA,NA,NA,NA,"2451 SW Cherry Park Road Troutdale OR 97060",45.529554917258,-122.409661152591,0,0,1,0,0,0,0,0,0,0,0,0,NA
+"Bethanie's Room","1636 NW Lovejoy St, Portland, OR 97209","75","Blanchet House","75","Women only; opening early 2026","https://blanchethouse.org/portland-womens-shelter-bethanies-room/","Independent","Congregate","1636 NW Lovejoy St Portland OR 97209",45.52976769187,-122.688160614431,0,0,0,0,0,0,0,0,0,0,1,0,"NORTHWEST DISTRICT"
+"Right 2 Dream Too","999 N Thunderbird Way, Portland, OR 97227","58",NA,"58","pods are much less than what is shown here. max people may be right, but there are a small number of pods","Walk up to reserve a congregate bed","Independent with City Support","Congregate + a few pods","999 N Thunderbird Way Portland OR 97227",45.530088383486,-122.669141824669,0,0,0,0,0,0,0,0,0,0,1,0,"LLOYD"
+"Station Place Towers","1020 NW 9th Ave 
+ Portland, OR 97209","76.0",NA,NA,NA,NA,NA,NA,"1020 NW 9th Ave Portland OR 97209",45.530347258565,-122.679772927742,0,0,0,0,0,0,0,0,0,0,0,1,"PEARL DISTRICT"
+"Family Promise","14986 NW Cornell Rd, Portland, OR 97229","50","Community Action","30",NA,"Link: https://www.washingtoncountyor.gov/housing/homeless-services-division/documents/shelter-update-and-referral-process/download?inline","Washington County","Estimated","14986 NW Cornell Rd Portland OR 97229",45.530363268,-122.833521590956,0,0,0,0,0,0,0,0,0,0,1,0,NA
+"The Louisa Flowers","515 NE Holladay St,
+ Portland, OR 97232","20.0",NA,NA,NA,NA,NA,NA,"515 NE Holladay St Portland OR 97232",45.530443063718,-122.660350381704,0,0,0,0,0,0,0,0,0,0,0,1,"LLOYD"
+"River District Navigation Center","1111 NW Naito Pkwy, Portland, Or","90","TPI","90","City assumed landlord control in Jan '24; continues to be funded by County.","Online Form: https://www.tprojects.org/shelter-access-pre-screening-form ","City","Congregate","1111 NW Naito Pkwy Portland Or",45.530714469743,-122.676839093993,0,0,0,0,0,0,0,0,0,0,1,0,"PEARL DISTRICT"
+"Lift Urban / Legacy Good Samaritan Free Food Market","1200 NW 23rd
+ Portland, OR 97210",NA,NA,NA,NA,NA,NA,NA,"1200 NW 23rd Portland OR 97210",45.531596497414,-122.698302633454,1,0,0,0,0,0,0,0,0,0,0,0,"NORTHWEST DISTRICT"
+"Northrup Overnight Shelter","1435 NW Northrup St, Portland, OR","200","Salvation Army","200","Hours of Operation: 8PM - 6AM
+
+Phone Number: 971-230-5350
+
+","1st come 1st served check in at 7pm - intake is 6pm to 11pm except for certain instances (hospital etc)","City","Overnight Shelter","1435 NW Northrup St Portland OR",45.531669294244,-122.686201344564,0,0,0,0,0,0,0,0,0,0,1,0,"PEARL DISTRICT"
+"SVDP St Therese","1260 NE 132nd Ave
+ Portland, OR 97230",NA,NA,NA,NA,NA,NA,NA,"1260 NE 132nd Ave Portland OR 97230",45.531670802986,-122.527077199205,1,1,0,0,0,0,0,0,0,0,0,0,"HAZELWOOD"
+"Unity Center for Behavioral Health","1225 NE 2nd Ave, Portland, OR 97232","107",NA,"107",NA,"If you have questions about accessing Unity Center, you may contact the Access Information and Referral Team at 503-944-8009.","Independent (County Health regulates)",NA,"1225 NE 2nd Ave Portland OR 97232",45.532127658619,-122.664400852595,0,0,0,0,0,0,0,0,0,1,0,1,"LLOYD"
+"Fairview-Columbia Library","1520 NE Village Street, Fairview, OR 97024",NA,NA,NA,NA,NA,NA,NA,"1520 NE Village Street Fairview OR 97024",45.532263948364,-122.439301741514,0,0,1,0,0,0,0,0,0,0,0,0,NA
+"The Resilience Initiative","1306 NE 2nd Ave, Portland, OR",NA,NA,NA,"https://quest-center.org/tri",NA,"County",NA,"1306 NE 2nd Ave Portland OR",45.532384019127,-122.663394102204,0,0,0,0,0,0,0,0,0,0,0,0,"LLOYD"
+"Facility Evergreen Care (post-acute Recuperative Care)","8225 NE Wasco St., Portland, OR, 97220","80",NA,"80",NA,NA,"Independent (County Health regulates)",NA,"8225 NE Wasco St Portland OR 97220",45.532600900872,-122.578152158567,0,0,0,0,0,0,0,0,0,0,0,1,"MONTAVILLA"
+"PACS Mobile Pantry (COW)","11020 NE Halsey St
+ Portland, OR 97220",NA,NA,NA,NA,NA,NA,NA,"11020 NE Halsey St Portland OR 97220",45.533117812841,-122.54957238331,1,0,0,0,0,0,0,0,0,0,0,0,"HAZELWOOD"
+"JOIN Day Center","1435 NE 81st Avenue, Portland, OR",NA,"JOIN",NA,"Monday, Wednesday, Thursday, and Friday; 11:00am-3:30pm",NA,"County ",NA,"1435 NE 81st Avenue Portland OR",45.533199662125,-122.58031611451,0,0,0,0,0,0,0,1,0,0,0,0,"MONTAVILLA"
+"The Madrona","10 N Weidler 
+ Portland, OR 97227","25.0",NA,NA,NA,NA,NA,NA,"10 N Weidler Portland OR 97227",45.533879224925,-122.667161516225,0,0,0,0,0,0,0,0,0,0,0,1,"LLOYD"
+"Central City Concern - Hooper Detox & Stabilization Center","1535 N Williams Ave, Portland, OR 97232","55",NA,"55",NA,NA,"County",NA,"1535 N Williams Ave Portland OR 97232",45.534033074758,-122.666982394954,0,0,0,0,0,0,0,0,1,1,0,1,"LLOYD"
+"Weidler Village","84 NE Weidler St., Portland, OR","38","Urban Alchemy","38",NA,"Referrals are made through the Street Services Coordination Center(SSCC). Contact SSCC staff by calling 311 or visiting https://www.portland.gov/sscc/homelessoutreach.","City","Alternative - Pods","84 NE Weidler St Portland OR",45.534129047549,-122.664882895846,0,0,0,0,0,0,0,0,0,0,1,0,"LLOYD"
+"Portland Rescue Mission - Shepherds Door","13207 NE Halsey St, Portland, OR","40","Portland Rescue Mission","40","estimated size","Link: I Need Help - Portland Rescue Mission","Independent",NA,"13207 NE Halsey St Portland OR",45.534186002581,-122.526522401034,0,0,0,0,0,0,0,0,0,0,0,1,"RUSSELL"
+"Cultivating Community","1530 NE 82nd Avenue, Portland, Or","39","TPI","39",NA,"Online Form: https://www.tprojects.org/shelter-access-pre-screening-form 
+","County","Motel","1530 NE 82nd Avenue Portland Or",45.53419824016,-122.57833019019,0,0,0,0,0,1,0,0,0,0,1,0,"MADISON SOUTH"
+"WeShine Parkrose","12505 NE Halsey St, Portland, OR 97230","10","WeShine ","10",NA,"Self referral through online forms and through partner orgs","Independent",NA,"12505 NE Halsey St Portland OR 97230",45.534223302051,-122.534014062273,0,0,0,0,0,0,0,0,0,0,1,1,"RUSSELL"
+"Vibrant!","1620 NW 14th Ave, 
+ Portland, OR 97209","40.0",NA,NA,NA,NA,NA,NA,"1620 NW 14th Ave Portland OR 97209",45.534471657842,-122.685440351574,0,0,0,0,0,0,0,0,0,0,0,1,"PEARL DISTRICT"
+"Banfield","1525 NE 37th Ave, Portland, Or","60","Transition Projects","52","A 60-bed emergency shelter open 24/7 for medically vulnerable men, women, and couples in NE Portland.
+
+","Online Form: https://www.tprojects.org/shelter-access-pre-screening-form 
+","County","Motel","1525 NE 37th Ave Portland Or",45.534536198496,-122.625936634199,0,0,0,0,0,0,0,0,0,0,1,0,"SULLIVAN'S GULCH/GRANT PARK"
+"Ellington","1610 NE 66th Ave, 
+ Portland, OR 97213","52.0",NA,NA,NA,NA,NA,NA,"1610 NE 66th Ave Portland OR 97213",45.534544035576,-122.594840863065,0,0,0,0,0,0,0,0,0,0,0,1,"MADISON SOUTH"
+"Broadway Vantage","8238 NE Broadway 
+ Portland, OR 97220","15.0",NA,NA,NA,NA,NA,NA,"8238 NE Broadway Portland OR 97220",45.534855088002,-122.578483076104,0,0,0,0,0,1,0,0,0,0,0,1,"MADISON SOUTH"
+"Hollywood East","4400 NE Broadway 
+ Portland, OR 97213","286.0",NA,NA,NA,NA,NA,NA,"4400 NE Broadway Portland OR 97213",45.534859949506,-122.617751454291,0,0,0,0,0,0,0,0,0,0,0,1,"HOLLYWOOD"
+"Northwest Library","2300 NW Thurman Street, Portland, OR 97210",NA,NA,NA,NA,NA,NA,NA,"2300 NW Thurman Street Portland OR 97210",45.535298784047,-122.699201257294,0,0,1,0,0,0,0,0,0,0,0,0,"NORTHWEST DISTRICT"
+"CFPA Community Pantry","1820 NE 40th Ave
+ Portland , OR 97212",NA,NA,NA,NA,NA,NA,NA,"1820 NE 40th Ave Portland OR 97212",45.53613827356,-122.621674855529,1,0,0,0,0,0,0,0,0,0,0,0,"HOLLYWOOD"
+"Cascadia Behavioral Healthcare, Inc. - Woodland Park Clinic","10373 NE Hancock St Suite 200, Portlnand, OR",NA,NA,NA,NA,NA,"Independent (County Health regulates)",NA,"10373 NE Hancock St  Portland OR",45.536482602142,-122.555872389374,0,0,0,0,0,0,0,0,0,1,0,0,"PARKROSE HEIGHTS"
+"Hollywood Library","4040 NE Tillamook Street, Portland, OR 97212",NA,NA,NA,NA,NA,NA,NA,"4040 NE Tillamook Street Portland OR 97212",45.537663612299,-122.62126791413,0,0,1,0,0,0,0,0,0,0,0,0,"HOLLYWOOD"
+"Rose Wood","4810 NE Sandy Blvd, Portland, OR","36.0",NA,NA,NA,NA,NA,NA,"4810 NE Sandy Blvd Portland OR",45.53850930442,-122.613776085253,0,0,0,0,0,0,0,0,0,0,0,1,"ROSE CITY PARK"
+"Songbird","2140 N. Williams 
+ Portland, OR 97227","40.0",NA,NA,NA,NA,NA,NA,"2140 N Williams Portland OR 97227",45.538550962479,-122.666524994497,0,0,0,0,0,0,0,0,0,0,0,1,"ELIOT"
+"Rockwood Family Tower","2261 NE181st Ave, Portland Or","90","Rockwood Community Development Corp.","35","Population served: Families with children","Call 211 and ask about family shelter. Link: https://rockwoodcdc.org/programs/east-county-housing/","County","Motel","2261 NE181st Ave Portland Or",45.538834731811,-122.478392339534,0,0,0,0,0,0,0,0,0,0,1,0,NA
+"Crossroads Food Bank","2407 NE 102nd Ave
+ Portland, OR 97220",NA,NA,NA,NA,NA,NA,NA,"2407 NE 102nd Ave Portland OR 97220",45.539528460027,-122.559137559756,1,0,0,0,0,0,0,0,0,0,0,0,"PARKROSE HEIGHTS"
+"Barbara Maher","2322 N Williams Ave, Portland, OR 97227","32.0",NA,NA,NA,NA,NA,NA,"2322 N Williams Ave Portland OR 97227",45.539801123338,-122.666438493257,0,0,0,0,0,0,0,0,0,0,0,1,"ELIOT"
+"St Philip the Deacon Church","120 NE Knott St
+ Portland, OR 97212",NA,NA,NA,NA,NA,NA,NA,"120 NE Knott St Portland OR 97212",45.541684914167,-122.663819399971,0,1,0,0,0,0,0,0,0,0,0,0,"ELIOT"
+"School Pantry at McDaniel High (SUN/IRCO)","2735 NE 82nd Ave
+ Portland, OR 97220",NA,NA,NA,NA,NA,NA,NA,"2735 NE 82nd Ave Portland OR 97220",45.54185779092,-122.58034721137,1,0,0,1,0,0,0,0,0,0,0,0,"ROSEWAY/MADISON SOUTH"
+"Matt Dishman Community Center","77 NE Knott Street, Portland, OR 97212",NA,NA,NA,NA,NA,NA,NA,"77 NE Knott Street Portland OR 97212",45.542171651284,-122.66516218086,0,0,0,0,0,0,0,1,0,0,0,0,"ELIOT"
+"SVDP St Rose","2727 NE 54th Ave
+ Portland, OR 97213",NA,NA,NA,NA,NA,NA,NA,"2727 NE 54th Ave Portland OR 97213",45.542882981497,-122.607341465823,1,1,0,0,0,0,0,0,0,0,0,0,"ROSE CITY PARK"
+"Legacy Emanuel SARA Unit","2801 N Gantenbein Ave, Portland, OR 97227","8",NA,"8",NA,NA,"Independent (County Health regulates)",NA,"2801 N Gantenbein Ave Portland OR 97227",45.543280157979,-122.670105156801,0,0,0,0,0,0,0,0,0,0,0,1,"ELIOT"
+"Cascadia Behavioral Healthcare, Inc. - Garlington Center","3034 NE MLK Blvd, Portland, OR",NA,NA,NA,NA,NA,"Independent (County Health regulates)",NA,"3034 NE MLK Blvd Portland OR",45.545187334318,-122.661148338887,0,0,0,0,0,0,0,0,0,1,0,0,"ELIOT"
+"Garlington","3080 NE MLK Jr Blvd
+ Portland, OR 97212","26.0",NA,NA,NA,NA,NA,NA,"3080 NE MLK Jr Blvd Portland OR 97212",45.54532571954,-122.661271720501,0,0,0,0,0,0,0,0,0,0,0,1,"ELIOT"
+"Hazlenut Grove","3199 N Interstate Ave, Portland, OR","25","Shelter Now","25",NA,"Link: https://www.shelternow.org/approach","Independent with City Support","Pods","3199 N Interstate Ave Portland OR",45.546167996187,-122.679990425167,0,0,0,0,0,0,0,0,0,0,1,0,"OVERLOOK"
+"Mainspring Portland","3500 NE 82nd Avenue
+ Portland, OR 97220",NA,NA,NA,NA,NA,NA,NA,"3500 NE 82nd Avenue Portland OR 97220",45.548298026225,-122.578406968423,1,0,0,0,0,0,0,0,0,0,0,0,"MADISON SOUTH"
+"Allen Fremont Plaza","221 NE Freemont 
+ Street, Porltand, OR 
+ 97212","30.0",NA,NA,NA,NA,NA,NA,"221 NE Freemont Street Portland OR 97212",45.548573958477,-122.663164605695,0,0,0,0,0,0,0,0,0,0,0,1,"BOISE"
+"Beech Street","3650 NE Malloy St 
+ Portland, OR 97212","31.0",NA,NA,NA,NA,NA,NA,"3650 NE Malloy St Portland OR 97212",45.549089110246,-122.663266194362,0,0,0,0,0,0,0,0,0,0,0,1,"BOISE"
+"Jamii Program Palms Hotel","3801 N Interstate, Portland, Or","44","Urban League","44","For Adults age 65+ who identify as African-American. The program lasts 18 to 24 months. During that time those at the motel will receive meals, health care, and help developing a plan toward permanent housing.
+
+","Contact the Urban League at 503-280-2600","County","Motel","3801 N Interstate Portland Or",45.549834219529,-122.681228864324,0,0,0,0,0,0,0,0,0,0,1,0,"OVERLOOK"
+"School Pantry at Parkrose Middle School (SUN/IRCO)","11800 NE Shaver
+ Portland , OR 97220",NA,NA,NA,NA,NA,NA,NA,"11800 NE Shaver Portland OR 97220",45.550474974117,-122.541304725474,1,0,0,1,0,0,0,0,0,0,0,0,"PARKROSE"
+"Gregory Heights Library","7921 NE Sandy Boulevard, Portland, OR 97213",NA,NA,NA,NA,NA,NA,NA,"7921 NE Sandy Boulevard Portland OR 97213",45.55166243834,-122.581276848252,0,0,1,0,0,0,0,0,0,0,0,0,"ROSEWAY"
+"Shaver Green","375 NE Shaver 
+ Portland, OR 97212","8.0",NA,NA,NA,NA,NA,NA,"375 NE Shaver Portland OR 97212",45.552391202912,-122.661929699901,0,0,0,0,0,0,0,0,0,0,0,1,"KING"
+"Hand Up Project - People's Pantry","4115 N. Mississippi Ave
+ Portland, OR 97217",NA,NA,NA,NA,NA,NA,NA,"4115 N Mississippi Ave Portland OR 97217",45.553587049038,-122.67584550319,1,0,0,0,0,0,0,0,0,0,0,0,"BOISE"
+"Allen Temple Food Pantry","4214 NE 8th Ave
+ Portland, OR 97211",NA,NA,NA,NA,NA,NA,NA,"4214 NE 8th Ave Portland OR 97211",45.554123029837,-122.657336500779,1,0,0,0,0,0,0,0,0,0,0,0,"KING"
+"McCoy Village","4310 NE MLK Jr. 
+ Blvd, Portland, OR 
+ 97211","10.0",NA,NA,NA,NA,NA,NA,"4310 NE MLK Jr Blvd Portland OR 97211",45.554648617075,-122.661329471814,0,0,0,0,0,0,0,0,0,0,0,1,"KING"
+"Sunrise Place","5724 NE Prescott St., Portland, OR","10.0",NA,NA,NA,NA,NA,NA,"5724 NE Prescott St Portland OR",45.554935068616,-122.603750239408,0,0,0,0,0,0,0,0,0,0,0,1,"CULLY"
+"Hayu Tilixam","5825 NE Prescott 
+ Portland OR 97218","8.0",NA,NA,NA,NA,NA,NA,"5825 NE Prescott Portland OR 97218",45.555655954199,-122.602599236463,0,0,0,0,0,0,0,0,0,0,0,1,"CULLY"
+"SVDP St Rita","10029 NE Prescott St
+ Portland, OR 97220",NA,NA,NA,NA,NA,NA,NA,"10029 NE Prescott St Portland OR 97220",45.555795303339,-122.559486163109,1,1,0,0,0,0,0,0,0,0,0,0,"PARKROSE"
+"Rigler Elementary School Free Food Market (SUN/Latino Network)","5401 NE Prescott
+ Portland, OR 97218",NA,NA,NA,NA,NA,NA,NA,"5401 NE Prescott Portland OR 97218",45.556055980528,-122.607789981462,1,0,0,1,0,0,0,0,0,0,0,0,"CULLY"
+"Patton Home","4619 N Michigan Ave 
+ Portland, OR 97217","16.0",NA,NA,NA,NA,NA,NA,"4619 N Michigan Ave Portland OR 97217",45.55651631465,-122.677578126396,0,0,0,0,0,0,0,0,0,0,0,1,"HUMBOLDT"
+"Portland Rescue Mission - Harbor","10336 NE Wygant St, Portland, OR","40","Portland Rescue Mission","40","estimated size","Link: https://portlandrescuemission.org/i-need-help/ ","Independent",NA,"10336 NE Wygant St Portland OR",45.556709894704,-122.556004152892,0,0,0,0,0,0,0,0,0,0,0,1,"PARKROSE"
+"EMO NE Emergency Food Program","4800 NE 72nd Ave
+ Portland, OR 97218",NA,NA,NA,NA,NA,NA,NA,"4800 NE 72nd Ave Portland OR 97218",45.558039683643,-122.588471371023,1,0,0,0,0,0,0,0,0,0,0,0,"CULLY"
+"Sandy Apartments","11401 NE Sandy Blvd 
+ Suite E 
+ Portland, OR 97220","14.0",NA,NA,NA,NA,NA,NA,"11401 NE Sandy Blvd Portland OR 97220",45.558178110774,-122.544981112026,0,0,0,0,0,0,0,0,0,0,0,1,"PARKROSE"
+"SVDP St Andrew","806 NE Alberta St
+ Portland, OR 97211",NA,NA,NA,NA,NA,NA,NA,"806 NE Alberta St Portland OR 97211",45.558651646394,-122.657091162473,1,1,0,0,0,0,0,0,0,0,0,0,"KING"
+"Otesha Place","4945 NE 15th Ave, 
+ Portland, OR 97211","10.0",NA,NA,NA,NA,NA,NA,"4945 NE 15th Ave Portland OR 97211",45.558658226188,-122.649949780968,0,0,0,0,0,0,0,0,0,0,0,1,"VERNON"
+"Rodeway Rosewood","9727 NE Sandy, Portland, Or","130","Do Good Multnomah","130","Referrals are made through County outreach workers. Veteran's have preference. ","Link: https://www.dogoodmultnomah.org/refer ","County","Motel","9727 NE Sandy Portland Or",45.559269560296,-122.562227632181,0,0,0,0,0,0,0,0,0,0,1,0,"PARKROSE"
+"Alberta Plaza","509 NE Alberta 
+ Portland, OR 97211","22.0",NA,NA,NA,NA,NA,NA,"509 NE Alberta Portland OR 97211",45.559309248607,-122.659795080619,0,0,0,0,0,0,0,0,0,0,0,1,"KING"
+"Roseway Inn Motel Shelter","9723 N.E. Sandy Blvd., Portland, OR","90","Do Good Multnomah","90","24/7 Veteran-priority shelter, and the evolution of our first ever program that began in 2016. It houses 90 male-identifying participants, the majority of whom are Veterans.","Link: https://www.dogoodmultnomah.org/refer","County","Veterans shelter","9723 NE Sandy Blvd Portland OR",45.559514018502,-122.561934181751,0,0,0,0,0,0,0,0,0,0,1,0,"PARKROSE"
+"Cambridge Court","5224 N Vancouver Ave., Portland, OR","20.0",NA,NA,NA,NA,NA,NA,"5224 N Vancouver Ave Portland OR",45.560645491612,-122.668017559996,0,0,0,0,0,0,0,0,0,0,0,1,"HUMBOLDT"
+"Sharon Community Services SDA","5209 NE 22nd Ave
+ Portland, OR 97211",NA,NA,NA,NA,NA,NA,NA,"5209 NE 22nd Ave Portland OR 97211",45.560661920142,-122.643177538478,1,0,0,0,0,0,0,0,0,0,0,0,"VERNON"
+"Patton Park","5272 N Interstate Ave 
+ Portland, OR 97217","12.0",NA,NA,NA,NA,NA,NA,"5272 N Interstate Ave Portland OR 97217",45.560771806892,-122.681828757134,0,0,0,0,0,0,0,0,0,0,0,1,"OVERLOOK"
+"SVDP St Charles","5310 NE 42nd Ave
+ Portland, OR 97218",NA,NA,NA,NA,NA,NA,NA,"5310 NE 42nd Ave Portland OR 97218",45.561756764335,-122.619801332531,1,1,0,0,0,0,0,0,0,0,0,0,"CULLY"
+"Salvation Army Moore Street","5335 N Williams Ave
+ Portland, OR 97217",NA,NA,NA,NA,NA,NA,NA,"5335 N Williams Ave Portland OR 97217",45.56179523727,-122.66724759837,0,0,0,0,1,1,0,0,0,0,0,0,"HUMBOLDT"
+"Emerson Corner","11th & Emerson, 
+ Portland, OR 97211","4.0",NA,NA,NA,NA,NA,NA,"11th & Emerson Portland OR 97211",45.561815018562,-122.654106031477,0,0,0,0,0,0,0,0,0,0,0,1,"KING"
+"Villas de Mariposas","5020 NE Killingsworth 
+ Portland, OR 97218","10.0",NA,NA,NA,NA,NA,NA,"5020 NE Killingsworth Portland OR 97218",45.562142122333,-122.611096306989,0,0,0,0,0,0,0,0,0,0,0,1,"CULLY"
+"Walnut Park Shelter","5329 NE MLK, Portland, Or","72","TPI","72","Emergency shelter open 24/7 for men, women, and couples in NE Portland.","Link: https://www.tprojects.org/shelter-access-pre-screening-form","County","Congregate","5329 NE MLK Portland Or",45.562173344922,-122.661845042678,0,0,0,0,0,0,0,0,0,0,1,0,"KING"
+"Moore Street Corps & Community Center","5325 N. Williams Avenue, Portland","148","Salvation Army","148","Open  7:00 PM - 7:00 AM, Sunday - Saturday. open for 90 days starting Jan 7- in event of severe weather will be open 24 hours","1st come 1st served check in at 7pm - intake is 6pm to 11pm except for certain instances (hospital etc)","City","Emergency overnight","5325 N Williams Avenue Portland",45.56222552227,-122.667537360763,0,0,0,0,0,0,0,1,0,0,1,0,"HUMBOLDT"
+"One HOPE Fellowship (previously Genesis)","5425 NE 27th Ave
+ Portland, OR 97211",NA,NA,NA,NA,NA,NA,NA,"5425 NE 27th Ave Portland OR 97211",45.562390478124,-122.638166082389,1,0,0,0,0,0,0,0,0,0,0,0,"CONCORDIA"
+"Clara Vista Townhomes","6706 NE Killingsworth 
+ Portland, OR 97218","14.0",NA,NA,NA,NA,NA,NA,"6706 NE Killingsworth Portland OR 97218",45.562413444539,-122.593944921435,0,0,0,0,0,0,0,0,0,0,0,1,"CULLY"
+"McCuller Crossing","236 N Killingsworth, 
+ Portland, OR, 97217","19.0",NA,NA,NA,NA,NA,NA,"236 N Killingsworth Portland OR 97217",45.562440853362,-122.669389677546,0,0,0,0,0,0,0,0,0,0,0,1,"HUMBOLDT"
+"Ortiz Center Free Food Market","6736 NE Killingsworth
+ Portland, OR 97218",NA,NA,NA,NA,NA,NA,NA,"6736 NE Killingsworth Portland OR 97218",45.562445128133,-122.593272860438,1,0,0,0,0,0,0,0,0,0,0,0,"CULLY"
+"Walnut Park","5411 NE MLK, Portland, Or","80","TPI","80","County planning to close this one down","Online Form: https://www.tprojects.org/shelter-access-pre-screening-form 
+","County","Congregate","5411 NE MLK Portland Or",45.562823857391,-122.661582302979,0,0,0,0,0,0,0,0,0,0,1,0,"KING"
+"Los Jardines de la Paz","5530 NE 60th Ave 
+ Portland, OR 97218","10.0",NA,NA,NA,NA,NA,NA,"5530 NE 60th Ave Portland OR 97218",45.563151219656,-122.600601493661,0,0,0,0,0,0,0,0,0,0,0,1,"CULLY"
+"HIV Day center","2941 NE Ainsworth
+ Portland, OR 97211",NA,"Ecumenical Ministries of Oregon (EMO)",NA,"Clients can self-refer to the Day Center; the only requirements are that they are HIV positive and have incomes below 300 percent of the federal poverty level. There are no fees for any Day Center service.",NA,NA,NA,"2941 NE Ainsworth Portland OR 97211",45.566617346167,-122.635329311078,0,0,0,0,0,0,0,1,0,0,0,0,"CONCORDIA"
+"School Pantry at Ockley Green (SUN/SEI)","6031 N Montana Ave
+ Portland, OR 97217",NA,NA,NA,NA,NA,NA,NA,"6031 N Montana Ave Portland OR 97217",45.566989502668,-122.680771463868,1,0,0,1,0,0,0,0,0,0,0,0,"ARBOR LODGE"
+"C3 Food Pantry","6120 NE 57th Ave
+ Portland, OR 97218",NA,NA,NA,NA,NA,NA,NA,"6120 NE 57th Ave Portland OR 97218",45.567296406053,-122.604147206342,1,0,0,0,0,0,0,0,0,0,0,0,"CULLY"
+"Peninsula Park Community Center","700 N Rosa Parks Way, Portland, OR 97217",NA,NA,NA,NA,NA,NA,NA,"700 N Rosa Parks Way Portland OR 97217",45.569662491591,-122.673975081497,0,0,0,0,0,0,0,1,0,0,0,0,"PIEDMONT"
+"King + Parks","6445 NE MLK Jr Blvd, 
+ Portland, OR 97211","20.0",NA,NA,NA,NA,NA,NA,"6445 NE MLK Jr Blvd Portland OR 97211",45.569725942598,-122.661779496196,0,0,0,0,0,0,0,0,0,0,0,1,"PIEDMONT"
+"SVDP Holy Redeemer","25 N Rosa Parks Way
+ Portland, OR 97217",NA,NA,NA,NA,NA,NA,NA,"25 N Rosa Parks Way Portland OR 97217",45.570449594208,-122.667185991382,1,1,0,0,0,0,0,0,0,0,0,0,"PIEDMONT"
+"Brietung Building","6712 N E Garfield 
+ Ave, Portland, OR 
+ 97211","28.0",NA,NA,NA,NA,NA,NA,"6712 N E Garfield Ave Portland OR 97211",45.571346709305,-122.662040927756,0,0,0,0,0,0,0,0,0,0,0,1,"PIEDMONT"
+"Interstate Crossing","6847 N Interstate Ave., Portland, OR","12.0",NA,NA,NA,NA,NA,NA,"6847 N Interstate Ave Portland OR",45.572493982302,-122.682538369057,0,0,0,0,0,0,0,0,0,0,0,1,"ARBOR LODGE"
+"Charlotte B. Rutherford","6905 N Interstate Ave., Portland, OR","51.0",NA,NA,NA,NA,NA,NA,"6905 N Interstate Ave Portland OR",45.572844010579,-122.682362516728,0,0,0,0,0,0,0,0,0,0,0,1,"ARBOR LODGE"
+"School Pantry at Woodlawn School (SUN/SEI)","7200 NE 11th Avenue
+ Portland, OR 97211",NA,NA,NA,NA,NA,NA,NA,"7200 NE 11th Avenue Portland OR 97211",45.574941498029,-122.653266835331,1,0,0,1,0,0,0,0,0,0,0,0,"WOODLAWN"
+"Arbor Lodge","1952 N Lombard St, Portland, Or","108","Do Good Multnomah","106",NA,"Link: https://www.dogoodmultnomah.org/refer","County","Congregate + 18 pods","1952 N Lombard St Portland Or",45.576837400709,-122.686570735037,0,0,0,0,0,0,0,0,0,0,1,0,"ARBOR LODGE"
+"WeShine Lombard (St. Andrew's Village)","7600 N Hereford Ave, Portland, Or","0","WeShine ","0","Serves Adults who are age 45 or older or adults of any age with a physical disability. Priority for those who also identify as BIPOC, LGBTQIA+, or who have been camping in the nearby area. Opening Fall 2026.","N/A","Independent",NA,"7600 N Hereford Ave Portland Or",45.582065780452,-122.722186782734,0,0,0,0,0,0,0,0,0,0,1,0,"PORTSMOUTH"
+"Hereford House Food Pantry","7704 N Hereford Ave
+ Portland, OR 97203",NA,NA,NA,NA,NA,NA,NA,"7704 N Hereford Ave Portland OR 97203",45.582437559768,-122.721821415574,1,0,0,0,0,0,0,0,0,0,0,0,"PORTSMOUTH"
+"Tistilal Village","7622 N Gloucester 
+ Portland, OR 97203","8.0",NA,NA,NA,NA,NA,NA,"7622 N Gloucester Portland OR 97203",45.582663829244,-122.722556508483,0,0,0,0,0,0,0,0,0,0,0,1,"PORTSMOUTH"
+"Kenton Library","8226 N Denver Avenue, Portland, OR 97217",NA,NA,NA,NA,NA,NA,NA,"8226 N Denver Avenue Portland OR 97217",45.58285724166,-122.686392871051,0,0,1,0,0,0,0,0,0,0,0,0,"KENTON"
+"Peninsula Crossing Safe Rest Village","6767 N Syracuse St, Portland, OR 97203","0","Urban Alchemy","0","Will be decommissioned in May 2025. As of May 17, nobody is staying there. ","Referrals are made through the Street Services Coordination Center(SSCC). Contact SSCC staff by calling 311 or visiting https://www.portland.gov/sscc/homelessoutreach.","City","Alternative - Pods","6767 N Syracuse St Portland OR 97203",45.583690989569,-122.73699198977,0,0,0,0,0,0,0,0,0,0,1,0,"UNIVERSITY PARK"
+"Fenwick","8428 N Fenwick 
+ Portland, OR 97217","8.0",NA,NA,NA,NA,NA,NA,"8428 N Fenwick Portland OR 97217",45.584047388092,-122.684392781316,0,0,0,0,0,0,0,0,0,0,0,1,"KENTON"
+"Black Mental Health Oregon Free Food Market","8501 N Chautauqua Blvd
+ Portland, OR 97217",NA,NA,NA,NA,NA,NA,NA,"8501 N Chautauqua Blvd Portland OR 97217",45.584732608676,-122.70845571659,1,0,0,0,0,0,0,0,0,1,0,0,"PORTSMOUTH"
+"Argyle Gardens","8550 N Argyle Way, Portland, OR 97217","72.0",NA,NA,NA,NA,NA,NA,"8550 N Argyle Way Portland OR 97217",45.585399221436,-122.690422219546,0,0,0,0,0,0,0,0,0,0,0,1,"KENTON"
+"Kenton Women’s Village","2250-2344 N Columbia Blvd, Portland, OR 97217","20","Catholic Charities","20",NA,"Call waitlist number:  503.688.2632","Independent with City Support","Pods","2250 N Columbia Blvd Portland OR 97217",45.58600309565,-122.689617808298,0,0,0,0,0,0,1,0,0,0,1,0,"KENTON"
+"Mira Flores","8901 N Newell Ave 
+ Portland, OR 97203","8.0",NA,NA,NA,NA,NA,NA,"8901 N Newell Ave Portland OR 97203",45.587385942036,-122.732893155298,0,0,0,0,0,0,0,0,0,0,0,1,"PORTSMOUTH"
+"Charles Jordan Community Center","9009 N Foss Avenue, Portland, OR 97217",NA,NA,NA,NA,NA,NA,NA,"9009 N Foss Avenue Portland OR 97217",45.587753195124,-122.711387538682,0,0,0,0,0,0,0,1,0,0,0,0,"PORTSMOUTH"
+"University Park Seventh Day Adventist Free Food Market","4007 N Alaska Ave
+ Portland, OR 97203",NA,NA,NA,NA,NA,NA,NA,"4007 N Alaska Ave Portland OR 97203",45.588053979719,-122.708337699393,1,0,0,0,0,0,0,0,0,0,0,0,"PORTSMOUTH"
+"New Columbia","4605 N Trenton 
+ Portland, OR 97203","73.0",NA,NA,NA,NA,NA,NA,"4605 N Trenton Portland OR 97203",45.588838944951,-122.715059566645,0,0,0,0,0,0,0,0,0,0,0,1,"PORTSMOUTH"
+"St. John's Food Share","8100 N Lombard St.
+ Portland, OR 97203",NA,NA,NA,NA,NA,NA,NA,"8100 N Lombard St Portland OR 97203",45.589299153345,-122.749450599192,1,0,0,0,0,0,0,0,0,0,0,0,"ST. JOHNS"
+"School Pantry at Roosevelt High School (SUN/SEI)","6941 N Central Street
+ Portland, OR 97203",NA,NA,NA,NA,NA,NA,NA,"6941 N Central Street Portland OR 97203",45.589895316209,-122.738708435902,1,0,0,1,0,0,0,0,0,0,0,0,"ST. JOHNS"
+"Motel 6 - Delta Park","1125 N Schmeer Rd, Portland, OR","80","Do Good Multnomah","60","Planned; would replace Palms Motel on interstate? Will be 65 rooms when open.","Link: https://www.dogoodmultnomah.org/shelter","County","Motel","1125 N Schmeer Rd Portland OR",45.589987433325,-122.679530690741,0,0,0,0,0,0,0,0,0,0,1,0,"EAST COLUMBIA"
+"School Pantry at Clarendon (SUN/Latino Network)","9325 N Van Houten Ave
+ Portland, OR 97203",NA,NA,NA,NA,NA,NA,NA,"9325 N Van Houten Ave Portland OR 97203",45.590407282855,-122.723754785361,1,0,0,1,0,0,0,0,0,0,0,0,"PORTSMOUTH"
+"Schrunk Riverview Tower","8832 N Syracuse St, 
+ Portland, OR 97203","118.0",NA,NA,NA,NA,NA,NA,"8832 N Syracuse St Portland OR 97203",45.59050635695,-122.758078427407,0,0,0,0,0,0,0,0,0,0,0,1,"CATHEDRAL PARK"
+"St Johns Village","8005 N Richmond Ave, Portland, OR 97203","19",NA,"19",NA,"Link: https://www.dogoodmultnomah.org/refer","Independent",NA,"8005 N Richmond Ave Portland OR 97203",45.590537998635,-122.750220979913,0,0,0,0,0,0,0,0,0,0,0,1,"ST. JOHNS"
+"Dignity Village","9401 NE Sunderland Ave, Portland, OR 97211","60","Diginity Village","60","Requirments: Must be currently unhoused, 18 years of age, fully vaccinated against COVID and volunteer work is required","Visit In Person(To get on waitlist):  Must fill out the initial intake questionnaire and ask any questions about the Village. To maintain your place in line, you must call in once a week,","Independent with City Support","Pods","9401 NE Sunderland Ave Portland OR 97211",45.591482513394,-122.636144534981,0,0,0,0,0,0,0,0,0,0,1,0,"SUNDERLAND"
+"St. John's Community Center","8427 N Central Street, Portland, OR 97203",NA,NA,NA,NA,NA,NA,NA,"8427 N Central Street Portland OR 97203",45.59220654219,-122.752131383285,0,0,0,0,0,0,0,1,0,0,0,0,"ST. JOHNS"
+"St Johns Drop-In Center","9000 N Lombard, Portland, OR",NA,"Do Good Multnomah",NA,"Open Monday-Friday, 9am–5pm. Showers are available 10am-4pm.
+Email nopodropin@dogoodmultnomah.org or call (503) 545-3499",NA,"County",NA,"9000 N Lombard Portland OR",45.592337509427,-122.757311231809,0,0,0,0,0,0,0,0,0,0,1,0,"ST. JOHNS"
+"Community of Hope","8911 N Leonard St, Portland, OR 97203","8","City Team","8","For Women and children. https://www.cityteam.org/get-involved/community-of-hope","Open 24/7; Accessible by reservation only at 503-852-1070 between 9 a.m. and 5 p.m.","Independent",NA,"8911 N Leonard St Portland OR 97203",45.592736152742,-122.754448560418,0,0,0,0,0,0,0,0,0,0,0,1,"ST. JOHNS"
+"North Portland Temporary Alternative Shelter Site","10505 N Portland Rd, Portland , Or","200","Urban Alchemy","160","Transition Projects shelters serve adults 18+","Referrals are made through the Street Services Coordination Center(SSCC). Contact SSCC staff by calling 311 or visiting https://www.portland.gov/sscc/homelessoutreach.","City","Alternative - parking + pods","10505 N Portland Rd Portland Or",45.599740280583,-122.720690277741,0,0,0,0,0,0,0,0,0,0,1,0,"ST. JOHNS"
+"Sitton Elementary School Free Food Market","9930 N. Smith
+ Portland, OR 97203",NA,NA,NA,NA,NA,NA,NA,"9930 N Smith Portland OR 97203",45.59993536938,-122.758383947778,1,0,0,1,0,0,0,0,0,0,0,0,"ST. JOHNS"
+"Bybee Lakes - County Beds","14355 N Bybee Lake Ct, Portland, OR","0","Helping Hands Reentry Outreach Centers","0","County planning to open 100 beds in Spring 2025 (after closing Greyhound Station shelter)","List of referral partners: https://helpinghandsreentry.org/bybee-lakes-hope-center","County","Congregate","14355 N Bybee Lake Ct Portland OR",45.62605639716,-122.757452885973,0,0,0,0,0,0,0,0,0,0,1,0,"ST. JOHNS"
+"Vancouver Safe Stay 3","415 W. 11th St, Vancouver, WA","40","Outsider's Inn","20","Safe Stay Communities are temporary housing communities offering residents greater access to services, increased stability, and safe, healthy, and humane living conditions to support transitioning out of homelessness. Each Safe Stay Community has 20 two-person structures that offer safe shelter for up to 40 residents. A nonprofit operator provides 24/7 onsite management and services.
+
+Health and safety are major priorities for the city and its partners. For this reason, all Safe Stay Communities will have screening or fencing, will provide sanitation and hygiene services, and offer a range of health services on site.",NA,"Clark County",NA,"415 W 11th St Vancouver WA",45.629316789857,-122.675763528177,0,0,0,0,0,1,0,0,0,0,0,1,NA
+"Open House Ministries Family Shelter","900 W 12th St, Vancouver, WA 98660","110",NA,"110","Access by calling to inquire: 360-737-0300
+Services: Family Shelter
+Website: www.sheltered.org",NA,"Clark County",NA,"900 W 12th St Vancouver WA 98660",45.630622103638,-122.680627881866,0,1,0,0,0,0,0,0,0,0,1,1,NA
+"Vancouver Safe Park Zone","1504 N.E. 138th Avenue, Vancouver, WA","80","Thrive2Survive","50","https://www.cityofvancouver.us/city-managers-office/homeless/vancouver-safe-parking-zone/",NA,"Clark County",NA,"1504 NE 138th Avenue Vancouver WA",45.634173641742,-122.531578867944,0,0,0,0,0,1,0,0,0,0,0,1,NA
+"Lifeline Connections","1601 E. Fourth Plain Blvd., Vancouver, WA",NA,NA,NA,NA,NA,NA,NA,"1601 E Fourth Plain Blvd Vancouver WA",45.637593164871,-122.656624541924,0,0,0,0,0,0,0,0,0,0,0,0,NA
+"Vancouver Safe Stay 2","4915 E. Fourth Plain Blvd, 98661","40","Living Hope Church","20","Safe Stay Communities are temporary housing communities offering residents greater access to services, increased stability, and safe, healthy, and humane living conditions to support transitioning out of homelessness. Each Safe Stay Community has 20 two-person structures that offer safe shelter for up to 40 residents. A nonprofit operator provides 24/7 onsite management and services.
+
+Health and safety are major priorities for the city and its partners. For this reason, all Safe Stay Communities will have screening or fencing, will provide sanitation and hygiene services, and offer a range of health services on site.",NA,"Clark County",NA,"4915 E Fourth Plain Blvd 98661",45.639286979865,-122.618925926564,0,0,0,0,0,1,0,0,0,0,0,1,NA
+"Vancouver Safe Stay 4","4611 Main St., Vancouver, WA","40","Do Good","20","Safe Stay Communities are temporary housing communities offering residents greater access to services, increased stability, and safe, healthy, and humane living conditions to support transitioning out of homelessness. Each Safe Stay Community has 20 modular shelters, which can safely house up to 40 residents. A nonprofit operator will provide 24/7 onsite management and services.
+
+Health and safety are major priorities for the city and its partners. For this reason, all Safe Stay Communities will have screening or fencing, will provide sanitation and hygiene services, and offer a range of health services on site.",NA,"Clark County",NA,"4611 Main St Vancouver WA",45.655580603357,-122.665060340737,0,0,0,0,0,1,0,0,0,0,0,1,NA
+"Vancouver Safe Stay 1","11400 N.E. 51st Circle, Vancouver, WA","40","Outsider's Inn","20","Safe Stay Communities are temporary housing communities offering residents greater access to services, increased stability, and safe, healthy, and humane living conditions to support transitioning out of homelessness. Each Safe Stay Community has 20 two-person structures that offer safe shelter for up to 40 residents. A nonprofit operator provides 24/7 onsite management and services.
+
+Health and safety are major priorities for the city and its partners. For this reason, all Safe Stay Communities will have screening or fencing, will provide sanitation and hygiene services, and offer a range of health services on site.",NA,"Clark County",NA,"11400 NE 51st Circle Vancouver WA",45.659170698216,-122.555051381958,0,0,0,0,0,1,0,0,0,0,0,1,NA
+"Oasis Day Center","NW 6th Ave & NW Glisan","200","Urban Alchemy","200","Hours of Operation: 6AM - 10PM, Daily
+
+https://www.portland.gov/shelter-services/city-day-centers/nw-glisan-oasis-day-center-nw-6th-ave-nw-glisan","No Referral
+","City","Day Center","NW 6th Ave & NW Glisan",45.526626,-122.676566,0,0,0,0,0,0,0,1,0,0,1,0,"OLD TOWN"
+"Cook Plaza-Day center","19421 S.E. Stark St",NA,"Sunstone Way",NA,"TBD",NA,NA,NA,"19421 SE Stark St",59.521484,17.9030796,0,0,0,0,0,0,0,1,0,0,0,0,NA
